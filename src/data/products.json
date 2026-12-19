@@ -1,0 +1,1416 @@
+[
+ {
+  "slug": "creme-jour-anti-age",
+  "gamme": "visage",
+  "nom": "CRÈME DE JOUR ANTI-ÂGE",
+  "description": "Crème de Jour Anti-Rides est un soin quotidien, enrichie en actifs naturels, aide à préserver la souplesse, la fermeté et l'éclat de la peau. Elle hydrate et contribue à réduire l'apparence des rides et ridules.",
+  "actifs": [
+   {
+    "nom": "Gel de Cactus",
+    "texte": "Un véritable réservoir de vitalité qui désaltère intensément l'épiderme. Véritable bouclier protecteur, il renforce la résistance naturelle de votre visage face aux agressions."
+   },
+   {
+    "nom": "Acide Hyaluronique",
+    "texte": "Un prodige scientifique qui gorge vos cellules d'une hydratation repulpante. Il comble les rides et ridules, redonnant au visage une fermeté et un éclat visiblement rajeunis."
+   },
+   {
+    "nom": "Huile essentielle d’Orange",
+    "texte": "Un concentré d'éclat qui revitalise les teints les plus ternes. Ses vertus antioxydantes protègent votre peau et révèlent une luminosité naturelle très fraîche"
+   }
+  ],
+  "bienfaits": [
+   "Hydrate, lisse et nourrit la peau en profondeur",
+   "Préserve la souplesse et l’éclat de la peau",
+   "Protège la peau des agressions extérieures",
+   "Revitalise adoucit et améliore la peau",
+   "Maintenient son équilibre hydrique"
+  ],
+  "utilisations": "Particulièrement recommandée pour les peaux normales, sèches, déshydratées, matures et en manque de fermeté ou d'éclat. Idéale pour les personnes souhaitant hydrater leur peau, améliorer son confort et contribuer à prévenir ou atténuer l'apparence des rides et ridules.",
+  "application": "Appliquer de préférence le soir sur une peau propre, légèrement humide Massez jusqu’à absorption complète en évitant le contour des yeux",
+  "ingredients": "PANTHENOL, OXYDE DE ZINC, GEL DE CACTUS, ACIDE HYALURONIQUE, HUILE DE JOJOBA, HUILE D’AMANDE DOUCE, HUILE ESSENTIELLE D’ORANGE",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. en cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement, en cas de rougeurs, d'irritations ou de réactions cutanées, cesser l'utilisation et rincer soigneusement",
+   "Un test cutané est recomandé avant la premiere utilisation.",
+   "Bien fermer le flacon après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Crème",
+   "Texture": "Emulsion",
+   "Couleur": "Blanche",
+   "Parfum": "Orange",
+   "PH": "5.8",
+   "Contenance": "50 g"
+  },
+  "badges": {
+   "peau": "Tous types de peaux / séches,deshydratées",
+   "origine": "95%",
+   "enceinte": "Adapté au femmes enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    381,
+    312
+   ]
+  },
+  "prix": 2800,
+  "stock": 12
+ },
+ {
+  "slug": "serum-visage-anti-age",
+  "gamme": "visage",
+  "nom": "SÉRUM VISAGE ANTI-ÂGE",
+  "description": "Le Sérum Visage Anti-Âge Cactuvia est un soin naturel concentré associant des huiles végétales reconnues pour leurs propriétés nourrissantes, régénérantes et antioxydantes. Il aide à préserver la peau, à atténuer l'apparence des rides et ridules, tout en nourrissant et protégeant la peau du dessèchement. Adapté à tous les types de peau.",
+  "actifs": [
+   {
+    "nom": "Huile de pépins de Figue de Barbarie",
+    "texte": "Naturellement riche en acides gras essentiels et en vitamine E. Elle aide à nourrir intensément la peau, à préserver son élasticité et à réduire l'apparence des signes visibles du vieillissement cutané."
+   },
+   {
+    "nom": "Huile d'Olive",
+    "texte": "Nourrissantes, adoucissantes et protectrices. Riche en antioxydants naturels, elle contribue à maintenir l'hydratation de la peau tout en améliorant sa souplesse et son confort."
+   },
+   {
+    "nom": "Vitamine E",
+    "texte": "Un puissant antioxydant qui aide à protéger la peau contre les agressions extérieures et le stress oxydatif. Elle participe à préserver la jeunesse, l'éclat et la vitalité de la peau."
+   }
+  ],
+  "bienfaits": [
+   "Nourrit et protège la peau contre le stress oxydatif",
+   "Atténue l'apparence des rides et ridules",
+   "Préserve la souplesse et l'élasticité de la peau",
+   "Améliore l'éclat naturel du teint",
+   "Aide à prévenir le dessèchement cutané"
+  ],
+  "utilisations": "Particulièrement recommandé pour les peaux sèches, très sèches, matures, déshydratées, ternes et en manque de fermeté ou d'élasticité. Idéal pour les personnes souhaitant nourrir intensément leur peau, préserver son confort et prévenir les signes visibles du vieillissement cutané.",
+  "application": "Appliquer de préférence le soir sur une peau propre, légèrement humide Massez jusqu’à absorption complète en évitant le contour des yeux",
+  "ingredients": "HUILE D'AMANDE DOUCE, MYRITOL 318, HUILE D'OLIVE, HUILE DE PÉPINS DE FIGUE DE BARBARIE, HUILE DE RICIN, HUILE D'AVOCAT, HUILE DE GERME DE BLÉ, HUILE DE CAROTTE, HUILE ESSENTIELLE D'EUCALYPTUS CITRONNÉ, HUILE ESSENTIELLE DE CITRONNELLE, VITAMINE E",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement, en cas de rougeurs, d'irritations ou de réactions cutanées, cesser l'utilisation et rincer soigneusement",
+   "Un test cutané est recomandé avant la premiere utilisation.",
+   "Ne pas appliquer sur une peau irritée, lésée ou présentant des plaies.",
+   "Bien fermer le flacon après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Sérum",
+   "Texture": "Sérum huileux",
+   "Couleur": "Dorée",
+   "Parfum": "Agrumes",
+   "PH": "6.0",
+   "Contenance": "30 ml"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "99%",
+   "enceinte": "Adapté au femmes enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    210,
+    538
+   ]
+  },
+  "prix": 3200,
+  "stock": 12
+ },
+ {
+  "slug": "gommage-2en1-gel-de-cactus",
+  "gamme": "visage",
+  "nom": "GOMMAGE 2en1 GEL DE CACTUS",
+  "description": "Un soin naturel 2-en-1 associant les propriétés hydratantes et apaisantes du gel de cactus aux vertus exfoliantes de la poudre de grains de figue de Barbarie. Il aide à revitaliser la peau, à éliminer les cellules mortes, à affiner le grain de peau tout en l'hydratant et en respectant son équilibre naturel. Adapté à tous les types de peau.",
+  "actifs": [
+   {
+    "nom": "Gel de Cactus",
+    "texte": "Riche en composés hydratants et apaisants. Il aide à maintenir l'hydratation naturelle de la peau, calme les sensations d'inconfort et favorise une peau souple, douce et revitalisée."
+   },
+   {
+    "nom": "Poudre de Grains de Figue de Barbarie",
+    "texte": "Un exfoliant naturel qui élimine les cellules mortes et les impuretés de la peau. Elle affine le grain de peau, stimule le renouvellement cutané et redonne éclat et douceur au teint."
+   },
+   {
+    "nom": "Vitamine E",
+    "texte": "Un puissant antioxydant qui aide à protéger la peau contre les agressions et le stress oxydatif. Elle contribue à préserver la souplesse de la peau et favorise son maintien en bon état."
+   }
+  ],
+  "bienfaits": [
+   "Élimine les cellules mortes et les impuretés",
+   "Ravive l'éclat naturel du teint",
+   "Favorise le renouvellement cutané",
+   "Hydrate et apaise la peau",
+   "Affine le grain de peau"
+  ],
+  "utilisations": "Particulièrement recommandé pour les peaux grasses, mixtes, à tendance acnéique, ternes ou présentant un grain de peau irrégulier. Convient également aux peaux normales souhaitant exfolier délicatement la peau, retrouver un teint plus lumineux et une peau plus lisse, tout en préservant son hydratation naturelle.",
+  "application": "Appliquer de préférence le soir sur une peau propre, légèrement humide Massez jusqu’à absorption complète en évitant le contour des yeux",
+  "ingredients": "GEL DE CACTUS, EAU DÉMINÉRALISÉE, GOMME XANTHANE, VITAMINE E, KATHON CG, POUDRE DE GRAINS DE FIGUE DE BARBARIE",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement; En cas de rougeurs, d'irritations ou de réactions cutanées, cesser l'utilisation et rincer soigneusement",
+   "Ne pas appliquer sur une peau irritée, lésée ou présentant des plaies.",
+   "Bien fermer le flacon après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Gommage",
+   "Texture": "Gel aqueux poudre granuleuse",
+   "Couleur": "Vert (gel) / Marron (poudre)",
+   "Parfum": "Naturel de cactus",
+   "PH": "6.0",
+   "Contenance": "Naturel de cactus"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "98%",
+   "enceinte": "Adapté au femmes enceintes",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    487,
+    491
+   ]
+  },
+  "prix": 2400,
+  "stock": 12
+ },
+ {
+  "slug": "shampoing-extrait-ortie",
+  "gamme": "cheveux",
+  "nom": "SHAMPOING À L’EXTRAIT D'ORTIE",
+  "description": "Grâce à l'action combinée de ces trois ingrédients naturels, il hydrate, fortifie la fibre capillaire, redonne du volume et de la brillance aux cheveux, aide à limiter leur chute et contribue à éliminer les pellicules tout en apaisant le cuir chevelu. Nettoie les cheveux en douceur sans agresser le cuir chevelu.",
+  "actifs": [
+   {
+    "nom": "Extrait d’ortie",
+    "texte": "Reconnu pour ses propriétés purifiantes et équilibrantes, il aide à réguler l’excès de sébum, à assainir le cuir chevelu et à renforcer les cheveux"
+   },
+   {
+    "nom": "Huile essentielle de romarin",
+    "texte": "Réputée pour ses propriétés tonifiantes et stimulantes, elle aide à revitaliser le cuir chevelu, à fortifier les cheveux et à favoriser leur vitalité"
+   },
+   {
+    "nom": "Gel de Cactus",
+    "texte": "Riche en composés hydratants et antioxydants, il contribue à hydrater, apaiser et protéger le cuir chevelu tout en apportant douceur et souplesse aux cheveux"
+   }
+  ],
+  "bienfaits": [
+   "Purifie et assainie le cuir chevelu",
+   "Régule l'excès de sébum",
+   "réduit l'apparition des pellicules",
+   "Fortifie les cheveux et limite la chute",
+   "Apporte volume et brillance"
+  ],
+  "utilisations": "Convient particulièrement aux cheveux gras ou mixtes, aux cuirs chevelus à tendance pelliculaire, sujets à l'excès de sébum ou aux inconforts du cuir chevelu. Adapté également aux cheveux ternes, fragilisés ou sujets à la casse, ainsi qu'à toute personne recherchant un shampoing solide purifiant, fortifiant et équilibrant pour un usage",
+  "application": "Appliquer une quantité suffisante de shampoing sur cheveux mouillés, masser délicatement le cuir chevelu jusqu'à obtention d'une mousse, puis rincer abondamment. Renouveler l'application si nécessaire",
+  "ingredients": "EAU DÉMINÉRALISÉE, GLYCÉRINE VÉGÉTALE, HUILE D’AVOCAT, HUILE DE RICIN, EXTRAIT D’ORTIE, HUILE ESSENTIELLE DE ROMARIN, PROTÉINES DE GERME DE BLÉ , KATHON CG, CC7, BÉTAINE AB30, ACIDE CITRIQUE, PLANTAPON, PLANTACARD, ARYLPON TT",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement, En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement l'utilisation et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas appliquer sur un cuir chevelu irrité ou lésé.",
+   "Bien fermer le flacon après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Shampoing",
+   "Texture": "Liquide visqueux",
+   "Couleur": "Vert clair",
+   "Parfum": "Romarin",
+   "PH": "6.0",
+   "Contenance": "250 ml"
+  },
+  "badges": {
+   "peau": "Cheveux gras",
+   "origine": "99%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    229,
+    726
+   ]
+  },
+  "prix": 1900,
+  "stock": 12
+ },
+ {
+  "slug": "shampoing-solide",
+  "gamme": "cheveux",
+  "nom": "SHAMPOING SOLIDE",
+  "description": "Shampoing solide naturel formulé à base de poudre de romarin, conçu pour nettoyer les cheveux en douceur tout en purifiant le cuir chevelu. Sa formule aide à réguler l'excès de sébum, à réduire les pellicules et à fortifier la fibre capillaire, laissant les cheveux propres, légers, brillants et revitalisés. Adapté à un usage fréquent .",
+  "actifs": [
+   {
+    "nom": "Poudre de romarin",
+    "texte": "Purifie le cuir chevelu et aide à réguler l'excès de sébum. Contribue à assainir le cuir chevelu et à limiter l'apparition des pellicules"
+   },
+   {
+    "nom": "Huile Essentielle de Romarin",
+    "texte": "Réputée pour ses propriétés tonifiantes et stimulantes, elle aide à revitaliser le cuir chevelu, à fortifier les cheveux et à favoriser leur vitalité."
+   },
+   {
+    "nom": "Gel de Cactus",
+    "texte": "Riche en composés hydratants et antioxydants, il contribue à hydrater, apaiser et protéger le cuir chevelu tout en apportant douceur et souplesse aux cheveux"
+   }
+  ],
+  "bienfaits": [
+   "Régule l'excès de sébum et réduit les pellicules et les squames",
+   "Purifie le cuir chevelu et apaise les sensations d'inconfort",
+   "Fortifie la fibre capillaire et limite la casse des cheveux",
+   "Favorise des cheveux plus forts, plus brillants et plus volumineux",
+   "Laisse les cheveux souples, légers et faciles à coiffer"
+  ],
+  "utilisations": "Convient particulièrement aux cheveux gras, aux cuirs chevelus à tendance pelliculaire et aux cheveux sujets à l'excès de sébum. Adapté aux cheveux fragilisés, fins ou sujets à la chute liée à la casse, ainsi qu'à toute personne recherchant un shampoing purifiant, fortifiant et équilibrant pour un usage régulier.",
+  "application": "Mouiller abondamment les cheveux et le shampoing solide. Faire mousser entre les mains ou directement sur le cuir chevelu, masser délicatement quelques minutes, puis répartir la mousse sur les longueurs avant de rincer soigneusement à l'eau claire.",
+  "ingredients": "MACÉRAT D'AIL, HUILE D'OLIVE, HUILE DE PÉPINS DE FIGUE DE BARBARIE, HUILE ESSENTIELLE DE ROMARIN, VITAMINE E.",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement, En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement l'utilisation et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas appliquer sur un cuir chevelu irrité ou lésé.",
+   "Bien fermer le flacon après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Shampoing",
+   "Texture": "Liquide visqueux",
+   "Couleur": "Vert clair",
+   "Parfum": "Romarin",
+   "PH": "6.0",
+   "Contenance": "250 ml"
+  },
+  "badges": {
+   "peau": "Cheveeux gras / mixte, à tendance pelliculaire",
+   "origine": "95%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    466,
+    302
+   ]
+  },
+  "prix": 1200,
+  "stock": 12
+ },
+ {
+  "slug": "masque-capillaire-reparateur",
+  "gamme": "cheveux",
+  "nom": "MASQUE CAPILLAIRE RÉPARATEUR",
+  "description": "Le Masque Capillaire Réparateur est un soin intensif à base d'actifs naturels, formulé pour nourrir, réparer et renforcer les cheveux secs, abîmés ou fragilisés. Il hydrate durablement, facilite le démêlage et laisse les cheveux plus doux, plus souples, plus brillants et visiblement plus sains.",
+  "actifs": [
+   {
+    "nom": "Huile d'Amande Douce",
+    "texte": "Reconnue pour ses propriétés nourrissantes et adoucissantes. Elle aide à prévenir le dessèchement des cheveux, facilite le démêlage et apporte douceur, souplesse et brillance à la fibre capillaire."
+   },
+   {
+    "nom": "Huile d'Argan",
+    "texte": "Riche en acides gras essentiels et en vitamine E, elle nourrit intensément les cheveux, contribue à réparer les longueurs fragilisées, renforce la fibre capillaire et protège les cheveux des agressions extérieures."
+   },
+   {
+    "nom": "Gel de Cactus",
+    "texte": "Apprécié pour ses propriétés hydratantes et revitalisantes, il aide à maintenir l'hydratation des cheveux, améliore leur élasticité, réduit les frisottis et laisse la chevelure douce, souple et brillante."
+   }
+  ],
+  "bienfaits": [
+   "Nourrit intensément les cheveux",
+   "Répare, renforce et lisse la fibre capillaire",
+   "Hydrate durablement les cheveux",
+   "Facilite le démêlage",
+   "Redonne douceur, souplesse et brillance"
+  ],
+  "utilisations": "Particulièrement aux cheveux secs, très secs, abîmés, cassants, déshydratés, ternes, colorés, bouclés, frisés, crépus ou sensibilisés par les traitements chimiques, les appareils chauffants ou les agressions extérieures.",
+  "application": "Appliquer une quantité généreuse de masque sur cheveux propres et essorés, sur les longueurs et les pointes. Répartir uniformément à l'aide des doigts ou d'un peigne à dents larges. Laisser agir 10 à 15 minutes, puis rincer abondamment à l'eau tiède. Utiliser 1 à 2 fois par semaine, selon les besoins.",
+  "ingredients": "EAU DISTILLÉE, HUILE D'AMANDE DOUCE, HUILE DE RICIN, HUILE D'ARGAN, GEL DE CACTUS, KÉRATINE, PROVITAMINE B5, GLYCÉRINE, LAANET 16, CIRE ÉMULSIFIANTE (BTMS), POLYQUATERNIUM, CC7, CONSERVATEUR, PARFUM.",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement, En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement l'utilisation et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas appliquer sur un cuir chevelu irrité ou lésé.",
+   "Bien fermer le flacon après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Crème",
+   "Texture": "Emultion crème",
+   "Couleur": "Blanche",
+   "Parfum": "Orange",
+   "PH": "5.8",
+   "Contenance": "100 g"
+  },
+  "badges": {
+   "peau": "Cheveux secs, abîmés, cassants & fragilisés",
+   "origine": "95%",
+   "enceinte": "Adapté au femmes enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    404,
+    320
+   ]
+  },
+  "prix": 2200,
+  "stock": 12
+ },
+ {
+  "slug": "serum-capillaire-demelant",
+  "gamme": "cheveux",
+  "nom": "SÉRUM CAPILLAIRE DÉMÊLANT",
+  "description": "Sérum capillaire naturel conçu pour faciliter le démêlage, nourrir et protéger la fibre capillaire. Sa formule aide à discipliner les cheveux, à réduire les frisottis et à prévenir la casse liée au brossage. Il apporte douceur, souplesse et brillance tout en laissant les cheveux légers, soyeux et faciles à coiffer, sans effet gras.",
+  "actifs": [
+   {
+    "nom": "Huile d'Amande Douce",
+    "texte": "Nourrit et adoucit la fibre capillaire. Elle facilite le démêlage, aide à prévenir la casse et apporte douceur, souplesse et brillance aux cheveux."
+   },
+   {
+    "nom": "Huile d'Olive",
+    "texte": "Riche en acides gras essentiels et en antioxydants, elle nourrit intensément les cheveux, améliore leur souplesse et aide à protéger la fibre capillaire contre le dessèchement."
+   },
+   {
+    "nom": "Huile de Pépins de Figue de Barbarie",
+    "texte": "Huile précieuse riche en vitamine E et en acides gras essentiels. Elle contribue à nourrir, protéger et revitaliser les cheveux tout en améliorant leur douceur, leur souplesse et leur éclat."
+   }
+  ],
+  "bienfaits": [
+   "Discipline les cheveux, facilite démêlage et coiffage sans effet gras.",
+   "Nourrit intensément et lisse la fibre capillaire",
+   "Aide à prévenir la casse liée au brossage",
+   "Protège les longueurs contre le dessèchement et agressions",
+   "Laisse les cheveux soyeux, brillants et doux"
+  ],
+  "utilisations": "Particulièrement recommandé aux cheveux secs, abîmés, cassants, ternes, bouclés, frisés, crépus, difficiles à démêler ou sensibilisés par les colorations, les décolorations, les lissages, les appareils chauffants ou les agressions extérieures. Il est également adapté aux cheveux longs sujets aux nœuds et à la casse.",
+  "application": "Déposer 2 à 5 gouttes de sérum dans le creux de la main selon la longueur et la nature des cheveux, puis répartir uniformément sur les longueurs et les pointes des cheveux propres, humides ou secs. Insister sur les zones sèches ou sujettes aux nœuds. Ne pas rincer. Utiliser quotidiennement ou selon les besoins",
+  "ingredients": "HUILE D'AMANDE DOUCE, HUILE D'OLIVE, HUILE DE PÉPINS DE FIGUE DE BARBARIE, HUILE ESSENTIELLE DE LAVANDE VRAIE, VITAMINE E.",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement, En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement l'utilisation et rincer",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas appliquer sur un cuir chevelu irrité ou lésé.",
+   "Bien fermer le flacon après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Sérum",
+   "Texture": "Huile",
+   "Couleur": "Dorée",
+   "Parfum": "Lavande",
+   "PH": "5.5",
+   "Contenance": "50 ml"
+  },
+  "badges": {
+   "peau": "Cheveux secs, abîmés, & difficiles à démêler",
+   "origine": "99%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    212,
+    606
+   ]
+  },
+  "prix": 2100,
+  "stock": 12
+ },
+ {
+  "slug": "soin-capillaire",
+  "gamme": "cheveux",
+  "nom": "SOIN CAPILLAIRE",
+  "description": "Le Shampoing au Romarin est un soin lavant formulé à partir d'actifs d'origine naturelle, conçu pour purifier le cuir chevelu et prendre soin des cheveux gras ou à tendance pelliculaire. Il aide à réguler l'excès de sébum, à fortifier la fibre capillaire et laisse les cheveux propres, légers, doux, brillants et revitalisés.",
+  "actifs": [
+   {
+    "nom": "Extrait d'Ortie",
+    "texte": "Reconnu pour ses propriétés purifiantes et équilibrantes, il aide à réguler l'excès de sébum, assainit le cuir chevelu et contribue à renforcer les cheveux dès la racine."
+   },
+   {
+    "nom": "Huile Essentielle de Romarin",
+    "texte": "Réputée pour ses propriétés tonifiantes et stimulantes, elle aide à revitaliser le cuir chevelu, fortifie les cheveux et favorise leur vitalité tout en procurant une agréable sensation de fraîcheur."
+   },
+   {
+    "nom": "Gel de Cactus",
+    "texte": "Naturellement riche en composés hydratants et antioxydants, il contribue à hydrater, apaiser et protéger le cuir chevelu tout en apportant douceur et souplesse aux cheveux."
+   }
+  ],
+  "bienfaits": [
+   "Purifie le cuir chevelu",
+   "Régule l'excès de sébum",
+   "Fortifie les cheveux",
+   "Apporte volume et brillance",
+   "Aide à réduire l’apparition de pellicules"
+  ],
+  "utilisations": "Convient particulièrement aux cheveux fragilisés, fins, cassants, clairsemés ou sujets à la chute liée à la casse. Adapté aux cuirs chevelus normaux à secs ainsi qu'aux cheveux sensibilisés par le stress, la fatigue, les colorations, les décolorations, les lissages, les appareils chauffants ou la période post-partum.",
+  "application": "Appliquer une quantité suffisante de shampoing sur cheveux mouillés, masser délicatement le cuir chevelu jusqu'à obtention d'une mousse, puis rincer abondamment. Renouveler l'application si nécessaire. Utiliser 2 fois par semaine ou selon les besoins.",
+  "ingredients": "EAU DÉMINÉRALISÉE, GLYCÉRINE VÉGÉTALE, HUILE D’AVOCAT, HUILE DE RICIN, EXTRAIT D’ORTIE, HUILE ESSENTIELLE DE ROMARIN, PROTÉINES DE GERME DE BLÉ , KATHON CG, CC7, BÉTAINE AB30, ACIDE CITRIQUE, PLANTAPON, PLANTACARD, ARYLPON TT",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement, En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement l'utilisation et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas appliquer sur un cuir chevelu irrité ou lésé.",
+   "Bien fermer le flacon après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Shampoing",
+   "Texture": "liqude visqueux",
+   "Couleur": "Vert clair",
+   "Parfum": "Romarin",
+   "PH": "6.0",
+   "Contenance": "250 ml"
+  },
+  "badges": {
+   "peau": "Cheveux fins, clairsemés ou affaiblis",
+   "origine": "100%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    217,
+    641
+   ]
+  },
+  "prix": 1900,
+  "stock": 12
+ },
+ {
+  "slug": "creme-solaire",
+  "gamme": "corps",
+  "nom": "CRÈME SOLAIRE",
+  "description": "L'Écran Solaire SPF 50+ Cactuvia est un soin de protection solaire à très haute protection conçu pour protéger la peau contre les rayons UVA et UVB. Sa formule aide à prévenir les effets néfastes de l'exposition solaire tout en contribuant à maintenir l'hydratation et le confort de la peau",
+  "actifs": [
+   {
+    "nom": "Oxyde de zinc",
+    "texte": "Filtre minéral qui offre une protection à large spectre contre les rayons UVA et UVB. Il aide à prévenir les coups de soleil et à protéger la peau des dommages liés à l'exposition solaire."
+   },
+   {
+    "nom": "Huile de carotte",
+    "texte": "Riche en bêta-carotène et en antioxydants, elle aide à protéger la peau du stress oxydatif tout en favorisant un teint éclatant. Elle contribue à nourrir, assouplir et revitaliser la peau."
+   },
+   {
+    "nom": "Huile essentielle de lavande",
+    "texte": "Apaisantes et purifiantes, elle aide à calmer les inconforts cutanés et à préserver l'équilibre de la peau. Elle procure également une agréable sensation de fraîcheur et de bien-être"
+   }
+  ],
+  "bienfaits": [
+   "Offre une haute protection contre les rayons UVA et UVB (SPF 50+)",
+   "Prévenient les coups de soleil et les taches pigmentaires",
+   "Contribue à protéger la peau contre le vieillissement cutané lié au soleil",
+   "Hydrate et aide à maintenir le confort de la peau",
+   "Laisse un fini léger et non gras, idéal pour un usage quotidien"
+  ],
+  "utilisations": "Convient à tous les types de peau, y compris les peaux sensibles. Recommandée pour les adultes et les enfants de plus de 3 ans nécessitant une très haute protection solaire lors d'une exposition au soleil. Adaptée aux personnes pratiquant des activités de plein air ou exposées régulièrement aux rayons UV.",
+  "application": "Appliquer quotidiennement sur une peau propre et bien hydratée. Renouveler l'application toutes les 2 heures ainsi qu'après chaque baignade afin d'assurer une protection optimale",
+  "ingredients": "HYDROLAT DE ROSE, HYDROLAT DE LAVANDE, OXYDE DE ZINC, DIOXYDE DE TITANIUM, MÉTHXYNAMMAT, HUILE D’AVOCAT, HUILE DE CAROTTE, HUILE DE SÉSAME, HUILE ESSENTIELLE DE LAVANDE VRAI",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement, En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas utiliser en cas d'allergie connue à l'un des ingrédients.",
+   "Bien fermer le po après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Crème",
+   "Texture": "Emulsion",
+   "Couleur": "Blanche",
+   "Parfum": "Lavande",
+   "PH": "6.5",
+   "Contenance": "50 g"
+  },
+  "badges": {
+   "peau": "tous types de peaux",
+   "origine": "85%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    215,
+    605
+   ]
+  },
+  "prix": 2600,
+  "stock": 12
+ },
+ {
+  "slug": "lotion-nettoyante",
+  "gamme": "corps",
+  "nom": "LOTION NETTOYANTE",
+  "description": "Lotion nettoyante formulée à base de gel de cactus et d'eau de rose, conçue pour nettoyer délicatement la peau, éliminer les impuretés et les traces de maquillage tout en respectant son équilibre naturel. Sa formule hydrate, apaise et rafraîchit la peau pour un teint propre, doux et éclatant.",
+  "actifs": [
+   {
+    "nom": "Eau de rose de Damas",
+    "texte": "Reconnue pour ses propriétés apaisantes, tonifiantes et rafraîchissantes, elle aide à nettoyer la peau en douceur, à raviver l'éclat du teint et à procurer une agréable sensation de fraîcheur. Elle contribue également à préserver le confort des peaux sensibles."
+   },
+   {
+    "nom": "Gel de cactus",
+    "texte": "Riche en composés hydratants et antioxydants, il aide à maintenir l'hydratation de la peau, apaise les sensations d'inconfort et laisse la peau douce, souple et revitalisée."
+   },
+   {
+    "nom": "Huile essentielle de Géranium",
+    "texte": "Reconnue pour ses propriétés purifiantes, équilibrantes et tonifiantes, elle contribue à purifier la peau, à réguler l'excès de sébum et à favoriser un teint frais et lumineux. Elle apporte également une délicate fragrance naturelle."
+   }
+  ],
+  "bienfaits": [
+   "Nettoie délicatement la peau et élimine impuretés et maquillage",
+   "Purifie, hydrate et apaise la peau, même la plus sensible",
+   "Tonifie, rafraîchit et aide à raviver l'éclat naturel du teint",
+   "Laisse la peau douce, souple et confortable, sans effet de tiraillement",
+   "Prépare la peau à recevoir les soins suivants"
+  ],
+  "utilisations": "Elle convient à tous les types de peau, notamment aux peaux normales, mixtes, grasses, sensibles et déshydratées, ainsi qu'aux personnes souhaitant éliminer les impuretés, l'excès de sébum et les résidus de maquillage tout en apportant fraîcheur, hydratation et éclat au teint.Cette lotion nettoyante est conseillée aux personnes recherchant un nettoyage doux et quotidien du visage tout en préservant l'équilibre",
+  "application": "Appliquez matin et/ou soir sur le visage et le cou à l'aide d'un coton ou directement avec les mains propres. Passez délicatement sur la peau pour éliminer les impuretés, l'excès de sébum et les résidus de maquillage. Ne pas rincer, sauf si souhaité.",
+  "ingredients": "EAU DÉMINÉRALISÉE, EAU DE ROSE DE DAMAS, GLYCÉRINE VÉGÉTALE, HUILE ESSENTIELLE DE GÉRANIUM ROSA, VITAMINE E, BÉTAINE.",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement; En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas utiliser en cas d’allergie connue à l’un des ingrédients",
+   "Bien fermer le contenant après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Lotion",
+   "Texture": "Liquide",
+   "Couleur": "Transparente",
+   "Parfum": "Géranium rosat",
+   "PH": "5,5",
+   "Contenance": "150 ml"
+  },
+  "badges": {
+   "peau": "Tous type de peaux / peaux sensibles",
+   "origine": "95%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    165,
+    665
+   ]
+  },
+  "prix": 1800,
+  "stock": 12
+ },
+ {
+  "slug": "masque-eclaircissant",
+  "gamme": "corps",
+  "nom": "MASQUE ECLAIRCISSANT",
+  "description": "Soin éclaircissant à la poudre de Nila cible les taches pigmentaires, aide à éclaircir le visage et à unifier le teint. Grâce à sa synergie d'ingrédients actifs, ce soin lisse, adoucit la peau, lui redonne l'éclat",
+  "actifs": [
+   {
+    "nom": "Poudre de Nila",
+    "texte": "Contribue à illuminer le teint, à améliorer l'apparence de la peau et à lui redonner éclat et douceur"
+   },
+   {
+    "nom": "Gel de Cactus",
+    "texte": "Aide à hydrater, apaiser et revitaliser la peau tout en améliorant son confort et sa souplesse"
+   },
+   {
+    "nom": "Eau de rose de Damas",
+    "texte": "Reconnue pour ses propriétés apaisantes, tonifiantes et rafraîchissantes, elle aide à nettoyer la peau en douceur, à raviver l'éclat du teint et à procurer une agréable sensation de fraîcheur. Elle contribue également à préserver le confort des peaux sensibles."
+   }
+  ],
+  "bienfaits": [
+   "Aide à raviver l'éclat naturel de la peau et à illuminer le teint.",
+   "Atténue l'apparence des zones ternes et des irrégularités du teint.",
+   "Apporte douceur, confort et hydratation à la peau.",
+   "laisse la peau plus lumineuse, plus fraîche et visiblement revitalisée.",
+   "Offre un teint plus uniforme et éclatant."
+  ],
+  "utilisations": "Ce masque est conseillé aux personnes ayant le teint terne, irrégulier ou en manque d'éclat. Il convient à tous les types de peau, notamment aux peaux normales, sèches, mixtes, grasses et matures, recherchant un soin hydratant, revitalisant et anti-âge pour retrouver une peau plus douce et un teint plus uniforme et lumineux.",
+  "application": "Appliquer le masque sur une peau propre et sèche en couche uniforme sur le visage et/ou le corps, en évitant soigneusement le contour des yeux. Laisser agir pendant 12 à 15 minutes, puis rincer abondamment à l'eau tiède. Utiliser une à deux fois par semaine",
+  "ingredients": "EAU DÉMINÉRALISÉE, EAU DE ROSE, POUDRE DE NILA, ARGILE BLANCHE, GLYCERINE VEGETALE, GEL DE CACTUS, KATHON CG, HUILE D’ARGAN",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement; En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas utiliser en cas d’allergie connue à l’un des ingrédients",
+   "Bien fermer le contenant après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Masque",
+   "Texture": "Crème",
+   "Couleur": "Bleu",
+   "Parfum": "Nila",
+   "PH": "6.5",
+   "Contenance": "50 g"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "95%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    392,
+    324
+   ]
+  },
+  "prix": 2300,
+  "stock": 12
+ },
+ {
+  "slug": "hydrolat",
+  "gamme": "corps",
+  "nom": "HYDROLAT",
+  "description": "L'Eau de Rose de Damas est une lotion tonique naturelle obtenue par distillation des pétales de Rosa damascena. Elle rafraîchit, hydrate et apaise la peau, aide à resserrer les pores et à rééquilibrer le pH naturel.",
+  "actifs": [
+   {
+    "nom": "Eau de rose de Damas",
+    "texte": "Reconnue pour ses propriétés apaisantes, tonifiantes et rafraîchissantes, elle aide à nettoyer la peau en douceur, à raviver l'éclat du teint et à procurer une agréable sensation de fraîcheur. Elle contribue également à préserver le confort des peaux sensibles."
+   }
+  ],
+  "bienfaits": [
+   "Tonifie et rafraîchit la peau.",
+   "Hydrate et apaise la peau.",
+   "Élimine les dernières impuretés après le nettoyage.",
+   "Ravive l'éclat naturel du teint.",
+   "Procure une sensation immédiate de fraîcheur."
+  ],
+  "utilisations": "Convient à tous les types de peau, notamment aux peaux normales, sèches, mixtes, grasses, sensibles, déshydratées et ternes. Particulièrement recommandée aux personnes recherchant une lotion tonique naturelle pour hydrater, apaiser, rafraîchir la peau, raviver l'éclat du teint et compléter le nettoyage quotidien tout en respectant l'équilibre cutané",
+  "application": "Appliquer matin et soir sur une peau propre à l'aide d'un coton ou en vaporisation directe sur le visage. Laisser pénétrer naturellement avant l'application du sérum ou de la crème.",
+  "ingredients": "ROSA DAMASCENA FLOWER WATER, PRÉSERVATIVES (SELON LA FORMULE FINALE)",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement; En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas utiliser en cas d'allergie connue à l'un des ingrédients.",
+   "Bien fermer le po après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Lotion",
+   "Texture": "Liqude",
+   "Couleur": "Transparente",
+   "Parfum": "Florale",
+   "PH": "5,5",
+   "Contenance": "100 ml"
+  },
+  "badges": {
+   "peau": "peaux normales / séches,deshydratéz & Matures",
+   "origine": "100%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ]
+  },
+  "prix": 1500,
+  "stock": 12
+ },
+ {
+  "slug": "baume-reparateur-mains-et-pieds",
+  "gamme": "corps",
+  "nom": "BAUME RÉPARATEUR MAINS ET PIEDS",
+  "description": "Baume naturel réparateur, nourri, hydrate et protége les mains et les pieds secs ou fragilisés. Enrichie en beurres et huiles végétales qui restaure la barrière cutanée. Utilisé quotidiennement, il laisse la peau douce, souple en aidant à prévenir la sècheresse les gerçures et les crevasses.",
+  "actifs": [
+   {
+    "nom": "Cire d’abeille",
+    "texte": "Forme un film protecteur à la surface de la peau, aide à limiter la déshydratation, protège des agressions extérieures et contribue à maintenir la souplesse de la peau"
+   },
+   {
+    "nom": "Beurre de karité",
+    "texte": "Riche en acides gras et en composés nourrissants, il nourrit intensément, assouplit la peau, aide à réparer les zones sèches et procure un confort durable"
+   },
+   {
+    "nom": "Huile de tournesol",
+    "texte": "Riche en vitamine E et en acides gras essentiels, elle nourrit, adoucit et aide à préserver la barrière cutanée. Elle contribue à maintenir la peau souple, douce et protégée du dessèchement"
+   }
+  ],
+  "bienfaits": [
+   "Hydrate et nourrit intensément la peau même la plus sèche",
+   "Répare les zones rugueuses, les gerçures et les crevasses superficielles",
+   "Restaure la barrière cutanée et à protéger la peau des agressions",
+   "Prévient le dessèchement et apporte confort à la peau",
+   "Apaise les sensations d'inconfort et de tiraillement"
+  ],
+  "utilisations": "Convient en particulier aux peaux sèches à très sèches, rugueuses, gercées ou fragilisées. Idéal pour les mains et les pieds exposés au froid, aux lavages fréquents, aux produits ménagers ou à toute autre agression extérieure, ainsi que pour les talons, coudes et autres zones épaissies nécessitant une réparation et une nutrition intensives.",
+  "application": "Masser une petite quantité de baume sur une peau propre et sèche, délicatement des mains et/ou pieds en insistant sur les zones sèches, rugueuses, les talons, les gerçures et les crevasses jusqu'à absorption complète",
+  "ingredients": "BEURRE DE KARITÉ, CIRE D’ABEILLE, HUILE D’AMANDE DOUCE, HUILE DE COCO, VITAMINE E, HUILE ESSENTIELLE DE MENTHE.",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement; En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas utiliser en cas d'allergie connue à l'un des ingrédients.",
+   "Bien fermer le po après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Baume",
+   "Texture": "Baume",
+   "Couleur": "Jaune clair",
+   "Parfum": "Miel",
+   "PH": "7.0",
+   "Contenance": "50 g"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "98%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ]
+  },
+  "prix": 1700,
+  "stock": 12
+ },
+ {
+  "slug": "deodorant-solide",
+  "gamme": "corps",
+  "nom": "DÉODORANT SOLIDE",
+  "description": "Déodorant naturel formulé à partir d'ingrédients d'origine naturelle, conçu pour neutraliser les mauvaises odeurs tout en respectant l'équilibre naturel de la peau. Il aide à absorber l'humidité, procure une sensation de fraîcheur durable et laisse les aisselles douces et confortables.",
+  "actifs": [
+   {
+    "nom": "Poudre d'argile blanche",
+    "texte": "Reconnue pour ses propriétés absorbantes et adoucissantes, elle aide à absorber l'excès d'humidité, à purifier la peau et à préserver le confort des aisselles."
+   },
+   {
+    "nom": "Oxyde de zinc",
+    "texte": "Contribue à neutraliser les mauvaises odeurs, protège la peau des irritations liées aux frottements et aide à maintenir les aisselles fraîches et confortables."
+   },
+   {
+    "nom": "Huile d'amande douce",
+    "texte": "Nourrit, adoucit et assouplit la peau. Riche en acides gras essentiels, elle aide à prévenir le dessèchement, apaise les peaux sensibles et laisse les aisselles douces et hydratées."
+   }
+  ],
+  "bienfaits": [
+   "Neutralise efficacement les mauvaises odeurs au long de la journée.",
+   "absorbe l'excès d'humidité grâce à l'argile blanche et à l'oxyde de zinc",
+   "Respecte le processus de transpiration et n’obstrue pas les pores",
+   "Apaise, nourrit et laisse la peau douce et fraîche.",
+   "Prévient les sensations d'inconfort après le rasage ou l'épilation."
+  ],
+  "utilisations": "Aux personnes recherchant une protection efficace contre les mauvaises odeurs tout en respectant le processus naturel de transpiration. Il convient à tous les types de peau, notamment aux peaux normales, sensibles et délicates, ainsi qu'aux personnes souhaitant utiliser un déodorant d'origine naturelle offrant confort, douceur et fraîcheur au quotidien.",
+  "application": "Appliquer directement le stick sur des aisselles propres et sèches en effectuant 2 à 3 passages sous chaque aisselle afin de déposer une fine couche de produit",
+  "ingredients": "HUILE DE COCO, BEURRE DE KARITÉ, CIRE D’ABEILLE, HUILE D’AMANDE DOUCE, POUDRE D’ARGILE BLANCHE, OXYDE DE ZINC,VITAMINE E, FRAGRANCE.",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement; En cas de rougeurs, d'irritations ou de réactions cutanées, cesser immédiatement et rincer soigneusement",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas utiliser en cas d'allergie connue à l'un des ingrédients.",
+   "Bien fermer le po après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Baume",
+   "Texture": "Emultion",
+   "Couleur": "Blanche",
+   "Parfum": "Menthe Vanille Concombre",
+   "PH": "6.0",
+   "Contenance": "50 g"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "98%",
+   "enceinte": "Adapté au Femmes Enceintes",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ]
+  },
+  "prix": 1300,
+  "stock": 12
+ },
+ {
+  "slug": "dentifrice-en-poudre",
+  "gamme": "corps",
+  "nom": "DENTIFRICE EN POUDRE",
+  "description": "Dentifrice en poudre d'origine naturelle conçu pour nettoyer efficacement les dents tout en respectant l'équilibre de la cavité buccale. Il aide à rafraîchir durablement l'haleine, à préserver le confort des gencives et constitue une alternative écologique grâce à son format anhydre.",
+  "actifs": [
+   {
+    "nom": "Poudre de siwak",
+    "texte": "Traditionnellement utilisée pour l'hygiène bucco-dentaire, elle aide à nettoyer les dents, à réduire la plaque dentaire, à préserver la santé des gencives et à rafraîchir l'haleine."
+   },
+   {
+    "nom": "Poudre de curcuma",
+    "texte": "reconnue pour ses propriétés antioxydantes et purifiantes, elle contribue à maintenir une bonne hygiène buccale, à apaiser les gencives sensibles et à favoriser l'éclat naturel des dents."
+   },
+   {
+    "nom": "Huile essentielle de menthe poivrée",
+    "texte": "procure une sensation de fraîcheur intense, aide à purifier la cavité buccale et contribue à rafraîchir durablement l'haleine."
+   }
+  ],
+  "bienfaits": [
+   "Nettoie efficacement les dents et purifie la cavité buccale",
+   "Aide à réduire la plaque dentaire et à limiter la formation du tartre",
+   "Contribue à préserver des gencives saines et à apaise les sensibilités",
+   "Favorise une hygiène bucco-dentaire optimale au quotidien",
+   "Rafraîchit durablement l'haleine et procure propreté et fraîcheur"
+  ],
+  "utilisations": "Convient à tous les utilisateurs. Particulièrement recommandé aux personnes recherchant une solution naturelle pour leur hygiène bucco-dentaire quotidienne, notamment celles ayant des gencives sensibles, une tendance à l'accumulation de plaque dentaire ou de tartre, une haleine persistante, ou souhaitant maintenir des dents propres, des gencives saines et une haleine fraîche au quotidien.",
+  "application": "Humidifier la brosse à dents, puis la tremper légèrement dans la poudre ou déposer une quantité de dentifrice en poudre sur les poils de la brosse à l'aide d'une spatule propre. Brosser les dents et les gencives délicatement pendant 2 à 3 minutes, puis rincer abondamment la bouche à l'eau.",
+  "ingredients": "POUDRE DE SIWAK, POUDRE DE CURCUMA, POUDRE D’ARGILE BLANCHE, SEL DE MER, BICARBONATE DE CALCIUM, HUILE ESSENTIELLE DE MENTHE POIVRÉE, HUILE ESSENTIELLE DE GIROFLE",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage bucco-dentaire uniquement à ne pas avaler",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas appliquer sur un cuir chevelu irrité ou lésé.",
+   "Bien fermer le contenant après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Savon",
+   "Texture": "Granuleuse",
+   "Couleur": "Jaune",
+   "Parfum": "Siwak et menthe",
+   "PH": "7.0",
+   "Contenance": "30 g"
+  },
+  "badges": {
+   "peau": "",
+   "origine": "100%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ]
+  },
+  "prix": 900,
+  "stock": 0
+ },
+ {
+  "slug": "dentifrice-solide",
+  "gamme": "corps",
+  "nom": "DENTIFRICE SOLIDE",
+  "description": "Dentifrice solide formulé à base de gel de cactus et d'ingrédients naturels, nettoie efficacement les dents tout en respectant l'équilibre de la cavité buccale. Il aide à rafraîchir durablement l'haleine et à préserver le confort des gencives, excelente alternative écologique aux dentifrices classiques.",
+  "actifs": [
+   {
+    "nom": "Gel de cactus",
+    "texte": "Reconnu pour ses propriétés hydratantes et apaisantes, il contribue à préserver le confort des gencives, à maintenir une bonne hydratation de la muqueuse."
+   },
+   {
+    "nom": "Huile essentielle de menthe poivrée",
+    "texte": "procure une sensation de fraîcheur intense, aide à purifier la cavité buccale et contribue à rafraîchir durablement l'haleine"
+   },
+   {
+    "nom": "Poudre de siwak",
+    "texte": "Traditionnellement utilisée pour l'hygiène bucco-dentaire, elle aide à nettoyer les dents, à réduire la plaque dentaire, à préserver la santé des gencives et à rafraîchir l'haleine."
+   }
+  ],
+  "bienfaits": [
+   "Nettoie efficacement les dents et purifie la cavité buccale",
+   "Aide à réduire la plaque dentaire et à limiter la formation du tartre",
+   "Contribue à préserver des gencives saines et à apaise les sensibilités",
+   "Favorise une hygiène bucco-dentaire optimale au quotidien",
+   "Rafraîchit durablement l'haleine et procure propreté et fraîcheur"
+  ],
+  "utilisations": "Convient à tous les utilisateurs. Particulièrement recommandé aux personnes recherchant un dentifrice solide naturel pour une hygiène bucco-dentaire quotidienne, notamment en cas de gencives sensibles, de plaque dentaire ou de tartre. Il offre une alternative écologique et pratique aux dentifrices classiques.",
+  "application": "Humidifier légèrement la brosse à dents, puis la frotter directement sur le dentifrice solide pendant quelques secondes afin de prélever une quantité suffisante de produit. Brosser les dents et les gencives délicatement pendant 2 à 3 minutes, puis rincer abondamment la bouche à l'eau.",
+  "ingredients": "EAU DÉMINÉRALISÉ, HUILE DE COCO , SODIUM COCOYL ISETHIONATE ( SCI) BETAINE, GEL DE CACTUS POUDRE DE SIWAK POUDRE D’ARGILE BLANCHE, BICARBONATE DE CALCIUM, POUDRE DE CURCUMA, HUILE ESSENTIELLE DE MENTHE POIVRÉE, HUILE ESSENTIELLE DE GIROFLE.",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage bucco-dentaire uniquement à ne pas avaler",
+   "Effectuer un test cutané 24 heures avant la première utilisation.",
+   "Ne pas appliquer sur un cuir chevelu irrité ou lésé.",
+   "Bien fermer le contenant après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Savon",
+   "Texture": "Emulsion",
+   "Couleur": "jaune",
+   "Parfum": "siwak et menthe",
+   "PH": "7.0",
+   "Contenance": "20 g"
+  },
+  "badges": {
+   "peau": "",
+   "origine": "100%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ],
+   "cut": [
+    395,
+    399
+   ]
+  },
+  "prix": 900,
+  "stock": 12
+ },
+ {
+  "slug": "savon-au-cactus",
+  "gamme": "savons",
+  "nom": "SAVON AU CACTUS",
+  "description": "Savon naturel à base de gel de cactus et huile d’olive et autres actifs naturels, élimine efficacement les impuretés et l'excès de sébum sans dessécher la peau. Enrichi en gel de cactus, il aide à hydrater, apaiser et adoucir la peau, laissant une agréable sensation de fraîcheur.",
+  "actifs": [
+   {
+    "nom": "Huile d'olive 50%",
+    "texte": "Nourrit, pritège et adoucit la peau. Elle contribue à préserver le film hydrolipidique et aide à prévenir le dessèchement cutané"
+   },
+   {
+    "nom": "Beurre de karité 15%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   },
+   {
+    "nom": "Gel de cactus 05%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   }
+  ],
+  "bienfaits": [
+   "Reduit l'excès de sébum en respectant l'équilibre naturel de la peau",
+   "Hydrate, nourrit et apaise contre la sécheresse et déshydratation",
+   "Redonne douceur, souplesse et confort à la peau",
+   "Contribue à raviver l'éclat naturel du teint et élimine les impuretés",
+   "Aide à préserver la souplesse et la fermeté de la peau"
+  ],
+  "utilisations": "Particulièrement recommandé pour les peaux normales, sèches, déshydratées, sensibles, ternes et fatiguées, ainsi que pour les peaux en manque de confort et d'éclat. Idéal pour les personnes recherchant un nettoyage doux, hydratant, apaisant et respectueux de l'équilibre naturel de la peau.",
+  "application": "Humidifier la peau et le savon, faire mousser, appliquer sur la peau, puis rincer abondamment à l'eau claire.",
+  "ingredients": "HUILE D'OLIVE, HUILE DE COCO, BEURRE DE KARITÉ, HUILE DE RICIN, GEL DE CACTUS, POUDRE DE GRAINES DE FIGUE DE BARBARIE, EAU DEMINÉRALISÉE, NOOH",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement",
+   "Ne pas utiliser en cas d'allergie connue à l'un des ingrédients",
+   "Bien fermer le contenant après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Savon",
+   "Texture": "Solid",
+   "Couleur": "Beige / Vert",
+   "Parfum": "Huile d’olive",
+   "PH": "7.0",
+   "Contenance": "100 g"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "100 %",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ]
+  },
+  "prix": 700,
+  "stock": 12
+ },
+ {
+  "slug": "savon-au-romarin",
+  "gamme": "savons",
+  "nom": "SAVON AU ROMARIN",
+  "description": "Savon naturel à base de gel de cactus, d'huile d'olive, poudre de romarin et d'autres actifs naturels. Il combat les imperfections, telles que l'acné, les boutons et les points noirs et contribue à réguler l'excès de sébum.",
+  "actifs": [
+   {
+    "nom": "Huile d'olive 50%",
+    "texte": "Nourrit, pritège et adoucit la peau. Elle contribue à préserver le film hydrolipidique et aide à prévenir le dessèchement cutané"
+   },
+   {
+    "nom": "Beurre de karité 15%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   },
+   {
+    "nom": "Gel de cactus 05%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   },
+   {
+    "nom": "Poudre de Romarin 05%",
+    "texte": "Apporte des composés antioxydants d'origine naturelle, qui aident à protéger la peau du stress oxydatif"
+   }
+  ],
+  "bienfaits": [
+   "Purifie la peau et éliminer les impuretés et l'excès de sébum.",
+   "Nettoie et Respecte l'équilibre naturel de la peau.",
+   "Tonifie, revitalise let Contribue à une peau plus nette,.",
+   "Exfolie et favorisant une peau plus lisse et un teint plus éclatant.",
+   "Protège la peau du stress oxydatif"
+  ],
+  "utilisations": "Particulièrement recommandé pour les peaux mixtes, grasses et à imperfections, sujettes à l'excès de sébum, aux boutons et aux points noirs. Convient également aux peaux normales recherchant un nettoyage doux, purifiant et respectueux de l'équilibre cutané.",
+  "application": "Humidifier la peau et le savon, faire mousser, appliquer sur la peau, puis rincer abondamment à l'eau claire.",
+  "ingredients": "HUILE D'OLIVE, HUILE DE COCO, BEURRE DE KARITÉ, HUILE DE RICIN, POUDRE DE ROMARIN, EXTRAIT DE CACTUS BIO, EAU DEMINÉRALISÉE, NAOH",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement",
+   "Ne pas utiliser en cas d'allergie connue à l'un des ingrédients",
+   "Bien fermer le contenant après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Savon",
+   "Texture": "Solid",
+   "Couleur": "Beige / Vert",
+   "Parfum": "Huile d’olive",
+   "PH": "7.0",
+   "Contenance": "100 g"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "100 %",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ]
+  },
+  "prix": 700,
+  "stock": 12
+ },
+ {
+  "slug": "savon-au-nila",
+  "gamme": "savons",
+  "nom": "SAVON AU NILA",
+  "description": "Le Savon Glycériné à la Poudre de Nila est un soin nettoyant doux conçu pour les peaux présentant un teint irrégulier et des taches pigmentaires, il nettoie délicatement la peau et contribue à raviver son éclat naturel.",
+  "actifs": [
+   {
+    "nom": "Glycérine végétale 50%",
+    "texte": "Humectant naturel, attire et retient l'eau dans la peau. Maintenient l'hydratation, préserve la barrière cutanée et assouplit la peau"
+   },
+   {
+    "nom": "Huile de coco 30%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   },
+   {
+    "nom": "Gel de cactus 05%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   },
+   {
+    "nom": "Poudre de Nila 05%",
+    "texte": "Contribue à raviver l'éclat du teint, à améliorer visuellement son uniformité et à atténuer l'apparence des taches pigmentaires"
+   }
+  ],
+  "bienfaits": [
+   "Reduit l'excès de sébum, et respecte l’equilibre naturel de la peau",
+   "Hydrate, nourrit et apaise contre la sécheresse et déshydratation",
+   "Redonne douceur, souplesse et confort à la peau",
+   "Contribue à raviver l'éclat naturel du teint et élimine les taches",
+   "Aide à préserver la souplesse et la fermeté de la peau"
+  ],
+  "utilisations": "Particulièrement recommandé pour les peaux ternes, présentant un teint irrégulier, des taches pigmentaires, des marques post-imperfections ou un manque d'éclat. Idéal pour les personnes souhaitant retrouver un teint plus uniforme, lumineux et une peau douce tout en bénéficiant d'un nettoyage quotidien respectueux de l'équilibre cutané.",
+  "application": "Humidifier la peau et le savon, faire mousser, appliquer sur la peau, puis rincer abondamment à l'eau claire.",
+  "ingredients": "EAU DEMINERALISEE, NAOH, EXTRAIT DE CACTUS BIO, GLYCÉRINE VÉGÉTALE, HUILE DE COCO, ACIDE STÉARIQUE, SUCRE, POUDRE DE NILA, HUILE ESSENTIELLE DE LAVANDE VRAIE",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement",
+   "Ne pas utiliser en cas d'allergie connue à l'un des ingrédients",
+   "Bien fermer le contenant après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Savon",
+   "Texture": "Solide",
+   "Couleur": "Bleu verdâtre",
+   "Parfum": "Lavande",
+   "PH": "6,5",
+   "Contenance": "70 g"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "100%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ]
+  },
+  "prix": 750,
+  "stock": 12
+ },
+ {
+  "slug": "savon-argile-verte",
+  "gamme": "savons",
+  "nom": "SAVON À L’ARGILE VERTE",
+  "description": "Le Savon Glycériné à l'Argile Verte est spécialement formulé pour les peaux mixtes, grasses et à tendance acnéique. Il élimine l'excès de sébum et les impuretés susceptibles de favoriser l'apparition des imperfections, tout en nettoyant la peau en douceur sans la dessécher.",
+  "actifs": [
+   {
+    "nom": "Glycérine végétale 50%",
+    "texte": "Humectant naturel, attire et retient l'eau dans la peau. Maintenient l'hydratation, préserve la barrière cutanée et assouplit la peau"
+   },
+   {
+    "nom": "Huile de coco 30%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   },
+   {
+    "nom": "Gel de cactus 05%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   },
+   {
+    "nom": "Poudre d’argile verte 05%",
+    "texte": "Aux propriétés purifiantes et absorbantes, aide à éliminer l'excès de sébum, les impuretés et à laisser la peau plus nette"
+   }
+  ],
+  "bienfaits": [
+   "Purifie la peau en douceur et élimine les impuretés.",
+   "Aide à absorber l'excès de sébum.",
+   "Combat les imperfections des peaux à tendance acnéique..",
+   "Hydrate et apaise en Respectant la barrière cutanée",
+   "Affine le grain de peau et favorise un teint plus net"
+  ],
+  "utilisations": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation",
+  "application": "Humidifier la peau et le savon, faire mousser, appliquer sur la peau, puis rincer abondamment à l'eau claire.",
+  "ingredients": "EAU DÉMINÉRALISÉE, NAOH, EXTRAIT DE CACTUS BIO, GLYCÉRINE VÉGÉTALE, HUILE DE COCO, ACIDE STÉARIQUE, SUCRE, POUDRE D'ARGILE VERTE, HUILE ESSENTIELLE D'ARBRE À THÉ",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement",
+   "Ne pas utiliser en cas d'allergie connue à l'un des ingrédients",
+   "Bien fermer le contenant après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Savon",
+   "Texture": "Solid",
+   "Couleur": "Beige / Vert",
+   "Parfum": "Huile d’olive",
+   "PH": "6,5",
+   "Contenance": "70 g"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "100%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ]
+  },
+  "prix": 700,
+  "stock": 12
+ },
+ {
+  "slug": "savon-de-douche",
+  "gamme": "savons",
+  "nom": "SAVON DE DOUCHE",
+  "description": "Le Savon de Douche Glycériné au Gel de Cactus et aux Huiles Aromatiques Fraîches est un soin qui nettoie la peau en douceur tout en préservant son hydratation et procure une agréable sensation de fraîcheur.",
+  "actifs": [
+   {
+    "nom": "Glycérine végétale 50%",
+    "texte": "Humectant naturel, attire et retient l'eau dans la peau. Maintenient l'hydratation, préserve la barrière cutanée et assouplit la peau"
+   },
+   {
+    "nom": "Huile de coco 30%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   },
+   {
+    "nom": "Gel de cactus 05%",
+    "texte": "Nourrit la peau, aide à préserver son confort et laisse une sensation de douceur après utilisation"
+   },
+   {
+    "nom": "Huiles aromatiques fraîches 03%",
+    "texte": "Apportent une agréable sensation de fraîcheur, participent au confort cutané et procurent une expérience sensorielle revitalisante"
+   }
+  ],
+  "bienfaits": [
+   "Nettoie efficacement la peau sans l'agresser.",
+   "Hydrate et apaise la peau et apporte douceur et souplesse.",
+   "Procure une agréable sensation de fraîcheur durable.",
+   "Respecte l'équilibre naturel de la peau.",
+   "Laisse la peau douce, confortable et revitalisée après chaque douche."
+  ],
+  "utilisations": "Particulièrement recommandé pour les peaux normales, sèches, déshydratées et sensibles, ainsi que pour les personnes recherchant un nettoyage quotidien doux, hydratant et rafraîchissant. Idéal pour préserver le confort cutané et maintenir l'hydratation naturelle de la peau après chaque douche.",
+  "application": "Humidifier la peau et le savon, faire mousser, appliquer sur la peau, puis rincer abondamment à l'eau claire.",
+  "ingredients": "HUILE DE COCO, GLYCÉRINE VÉGÉTALE, ACIDE STÉARIQUE, EXTRAIT DE CACTUS BIO, FRAGRANCE NATURELLE, EAU DEMINÉRALISÉE",
+  "precautions": [
+   "Tenir hors de portée des enfants",
+   "Éviter tout contact avec les yeux. En cas de survenue, rincer immédiatement et abondamment à l’eau claire",
+   "Usage externe uniquement",
+   "Ne pas utiliser en cas d'allergie connue à l'un des ingrédients",
+   "Bien fermer le contenant après utilisation"
+  ],
+  "conservation": "Conservez à l’abri de lumière & chaleur. Conserver dans un endroit sec et tempéré (entre 15°C et 25°C). Le produit se préserve durant 24 mois dans son emballage d'origine scellé et 12 mois après ouverture.",
+  "specs": {
+   "Catégorie": "Savon",
+   "Texture": "Solide",
+   "Couleur": "Marron/Vert",
+   "Parfum": "Frais/Fruité",
+   "PH": "6,5",
+   "Contenance": "100 g"
+  },
+  "badges": {
+   "peau": "Tous types de peaux",
+   "origine": "100%",
+   "enceinte": "Adapté au Femmes Enceintes à partir du 2e trimestre",
+   "perturbateurs": "Sans perturbateurs endoctriniens"
+  },
+  "images": {
+   "card": [
+    800,
+    1000
+   ],
+   "bg": [
+    900,
+    1200
+   ]
+  },
+  "prix": 750,
+  "stock": 12
+ }
+]
