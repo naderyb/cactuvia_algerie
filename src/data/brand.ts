@@ -1,7 +1,10 @@
 // Every string in this file is copied verbatim from "Brand Book & Catalogue de produits" (Cactuvia).
 // Typos are kept on purpose: the client validates the wording, not us. See README → "Textes à valider".
 
-export const tagline = ["INSPIRÉE DE NOS TRADITIONS", "ISSUE DE LA NATURE"] as const;
+export const tagline = [
+  "INSPIRÉE DE NOS TRADITIONS",
+  "ISSUE DE LA NATURE",
+] as const;
 
 export const origine = {
   title: "ORIGINE & CRÉATION",
@@ -20,7 +23,8 @@ export const philosophie = {
     "Loin de la complexification actuelle des soins beauté, nous choisissons des formulations simplifiées et épurées, où la science est sollicitée pour renforcer, non pas pour remplacer ou dénaturer",
   ],
   promise: {
-    before: "Sur les pas de nos grand-mères, Cactuvia s’engage à créer des soins cosmétiques naturels à base de",
+    before:
+      "Sur les pas de nos grand-mères, Cactuvia s’engage à créer des soins cosmétiques naturels à base de",
     script: "figuier", // "figuier de barbarie"
     after: "et des plantes locales emblématiques de Kabylie et d’Algérie.",
   },
@@ -28,12 +32,14 @@ export const philosophie = {
 
 export const savoir = {
   title: "SAVOIR & EXPERTISE",
-  intro: "Cactuvia, dispose de nombres ressources qui font vivre et évoluer la marque au quotidien.",
+  intro:
+    "Cactuvia, dispose de nombres ressources qui font vivre et évoluer la marque au quotidien.",
   items: [
     {
       script: "heritage",
       image: "heritage",
-      title: "Héritage familial signature : Cactus Kabyle, transmis par nos grand-mères",
+      title:
+        "Héritage familial signature : Cactus Kabyle, transmis par nos grand-mères",
       body: "Leurs rituels de beauté, leur savoir-faire et leurs connaissances autour de cette plante ancestrale nourrissent encore aujourd'hui le développement de nos soins.",
     },
     {
@@ -60,12 +66,36 @@ export const savoir = {
 export const valeurs = {
   title: "NOS VALEURS",
   items: [
-    { script: "sante", label: "AVANT TOUT", body: "Nous créons des soins qui prennent soin de la beauté sans jamais la séparer de la santé. La sécurité et le respect de l’équilibre naturel du corps restent au cœur de nos choix." },
-    { script: "respect", label: "DE LA NATURE", body: "Nous puisons dans la richesse végétale algérienne avec respect. Nous veillons à préserver les ressources qui nous entourent et à inscrire notre activité dans une démarche responsable." },
-    { script: "science", label: "ET NATURE", body: "La science nous permet de comprendre la richesse des plantes, d’en préserver la pureté des actifs et de les intégrer dans des soins modernes, sans dénaturer ce qui fait leur valeur." },
-    { script: "qualite", label: "ET TRANSPARENCE", body: "Nous exigeons de nos soins la même qualité que celle que nous attendons pour nous-mêmes. Nous travaillons avec rigueur à chaque étape et parlons de nos produits avec honnêteté." },
-    { script: "proximite", label: "AVEC NOS CLIENTS", body: "Prendre soin, c’est aussi écouter. Nous restons proches de nos clients pour comprendre leurs besoins, les conseiller et les accompagner avec sincérité." },
-    { script: "savoir-faire", label: "LOCAL", body: "Nous croyons aux richesses de notre terre et aux savoir-faire qui y sont liés. Nous voulons contribuer à les faire vivre et porter une cosmétique algérienne fière de ses racines." },
+    {
+      script: "sante",
+      label: "AVANT TOUT",
+      body: "Nous créons des soins qui prennent soin de la beauté sans jamais la séparer de la santé. La sécurité et le respect de l’équilibre naturel du corps restent au cœur de nos choix.",
+    },
+    {
+      script: "respect",
+      label: "DE LA NATURE",
+      body: "Nous puisons dans la richesse végétale algérienne avec respect. Nous veillons à préserver les ressources qui nous entourent et à inscrire notre activité dans une démarche responsable.",
+    },
+    {
+      script: "science",
+      label: "ET NATURE",
+      body: "La science nous permet de comprendre la richesse des plantes, d’en préserver la pureté des actifs et de les intégrer dans des soins modernes, sans dénaturer ce qui fait leur valeur.",
+    },
+    {
+      script: "qualite",
+      label: "ET TRANSPARENCE",
+      body: "Nous exigeons de nos soins la même qualité que celle que nous attendons pour nous-mêmes. Nous travaillons avec rigueur à chaque étape et parlons de nos produits avec honnêteté.",
+    },
+    {
+      script: "proximite",
+      label: "AVEC NOS CLIENTS",
+      body: "Prendre soin, c’est aussi écouter. Nous restons proches de nos clients pour comprendre leurs besoins, les conseiller et les accompagner avec sincérité.",
+    },
+    {
+      script: "savoir-faire",
+      label: "LOCAL",
+      body: "Nous croyons aux richesses de notre terre et aux savoir-faire qui y sont liés. Nous voulons contribuer à les faire vivre et porter une cosmétique algérienne fière de ses racines.",
+    },
   ],
 } as const;
 
@@ -73,10 +103,26 @@ export const valeurs = {
 export const empreinte = {
   title: "NOTRE EMPREINTE",
   items: [
-    { n: "1", title: "LE FIGUIER DE BARBARIE, SIGNATURE DE CACTUVIA", body: "Le figuier de Barbarie, emblématique de notre culture, présent dans les gestes de beauté transmis par nos grand-mères et riche en bienfaits, est au cœur de nos soins, sous différentes formes : extrait brut, poudre et huile de pépins." },
-    { n: "2", title: "PLANTES EMBLÉMATIQUES, FORMULATIONS SIMPLIFIÉES", body: "Notre choix s’étend à des plantes emblématiques de notre patrimoine : ortie, romarin, ail, nila, huile d’olive…, les développer en formules simplifiées, dans le respect de leur authenticité, pour en préserver les bienfaits et perpétuer les gestes qui nous ont été transmis." },
-    { n: "4", title: "UNE COSMÉTIQUE ACCESSIBLE", body: "Nous veillons à proposer des soins à la fois abordables et de qualité, afin que nos produits soient accessible au plus grand nombre, avec un réseau de partenaires qui s’étend progressivement en Algérie et à l’international." },
-    { n: "5", title: "PARTAGER LE NATUREL", body: "plus de 80 expositions et foires réalisées en Algérie comme à l’étranger. Nous souhaitons ainsi partager une autre manière de prendre soin de soi, fondée sur la connaissance des plantes et l’attention portée à sa santé." },
+    {
+      n: "1",
+      title: "LE FIGUIER DE BARBARIE, SIGNATURE DE CACTUVIA",
+      body: "Le figuier de Barbarie, emblématique de notre culture, présent dans les gestes de beauté transmis par nos grand-mères et riche en bienfaits, est au cœur de nos soins, sous différentes formes : extrait brut, poudre et huile de pépins.",
+    },
+    {
+      n: "2",
+      title: "PLANTES EMBLÉMATIQUES, FORMULATIONS SIMPLIFIÉES",
+      body: "Notre choix s’étend à des plantes emblématiques de notre patrimoine : ortie, romarin, ail, nila, huile d’olive…, les développer en formules simplifiées, dans le respect de leur authenticité, pour en préserver les bienfaits et perpétuer les gestes qui nous ont été transmis.",
+    },
+    {
+      n: "4",
+      title: "UNE COSMÉTIQUE ACCESSIBLE",
+      body: "Nous veillons à proposer des soins à la fois abordables et de qualité, afin que nos produits soient accessible au plus grand nombre, avec un réseau de partenaires qui s’étend progressivement en Algérie et à l’international.",
+    },
+    {
+      n: "5",
+      title: "PARTAGER LE NATUREL",
+      body: "plus de 80 expositions et foires réalisées en Algérie comme à l’étranger. Nous souhaitons ainsi partager une autre manière de prendre soin de soi, fondée sur la connaissance des plantes et l’attention portée à sa santé.",
+    },
   ],
 };
 
@@ -121,7 +167,10 @@ export const vision = {
 
 export type GammeId = "visage" | "cheveux" | "corps" | "savons";
 
-export const gammes: Record<GammeId, { title: string; image: string; body: string[] }> = {
+export const gammes: Record<
+  GammeId,
+  { title: string; image: string; body: string[] }
+> = {
   visage: {
     title: "GAMME VISAGE",
     image: "visage",
@@ -160,5 +209,5 @@ export const contact = {
   serviceLabel: "Service Client :",
   email: "cactuvia.officiel@gmail.com",
   phones: ["0 540 149 386", "0 559 599 119"],
-  link: "linkt.ree/Cactuvia", // sic — probably linktr.ee/Cactuvia, to confirm
+  link: "linkt.ree/Cactuvia", // sic - probably linktr.ee/Cactuvia, to confirm
 };

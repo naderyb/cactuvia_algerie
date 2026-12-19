@@ -21,9 +21,14 @@ export type Product = {
   precautions: string[];
   conservation: string;
   specs: Record<string, string>;
-  badges: { peau: string; origine: string; enceinte: string; perturbateurs: string };
+  badges: {
+    peau: string;
+    origine: string;
+    enceinte: string;
+    perturbateurs: string;
+  };
   images: { card: Size; bg: Size; cut?: Size };
-  prix: number; // MOCK — not in the brand book
+  prix: number; // MOCK - not in the brand book
   stock: number; // MOCK
 };
 

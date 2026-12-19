@@ -1,4 +1,4 @@
-# Cactuvia — boutique en ligne
+# Cactuvia - boutique en ligne
 
 Next.js 15 (App Router) · React 19 · Tailwind CSS 4. Aucune librairie d'UI ni d'animation.
 
@@ -10,13 +10,13 @@ npm run build && npm start
 
 ## Ce qui est livré
 
-| Route | Rendu | Contenu |
-|---|---|---|
-| `/` | statique | Hero « la maison » (arches, calligraphie, sceau tournant, soin mis en avant), bandeau des gammes, rituel produit par produit au scroll, gammes, philosophie, sélection, valeurs |
-| `/boutique`, `/boutique/[gamme]` | statique (5 pages) | Catalogue filtré par gamme, filtres = liens (0 JS) |
-| `/produits/[slug]` | statique (21 pages) | Fiche complète (actifs, bienfaits, INCI, specs, précautions visibles), JSON-LD |
-| `/commande` | client | Commande en 3 étapes, paiement à la livraison (mock) |
-| `/cgv`, `/mentions-legales`, `/confidentialite` | statique | Squelettes juridiques à compléter (`[ ]`) |
+| Route                                           | Rendu               | Contenu                                                                                                                                                                         |
+| ----------------------------------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                                             | statique            | Hero « la maison » (arches, calligraphie, sceau tournant, soin mis en avant), bandeau des gammes, rituel produit par produit au scroll, gammes, philosophie, sélection, valeurs |
+| `/boutique`, `/boutique/[gamme]`                | statique (5 pages)  | Catalogue filtré par gamme, filtres = liens (0 JS)                                                                                                                              |
+| `/produits/[slug]`                              | statique (21 pages) | Fiche complète (actifs, bienfaits, INCI, specs, précautions visibles), JSON-LD                                                                                                  |
+| `/commande`                                     | client              | Commande en 3 étapes, paiement à la livraison (mock)                                                                                                                            |
+| `/cgv`, `/mentions-legales`, `/confidentialite` | statique            | Squelettes juridiques à compléter (`[ ]`)                                                                                                                                       |
 
 ## Règles respectées
 
@@ -55,6 +55,7 @@ Snapshots de prix/nom dans `order_items` : la commande reste juste même si le p
 ## Points à faire valider par le client
 
 **Coquilles / incohérences du PDF reprises telles quelles** (à corriger à la source) :
+
 - Gommage : « Contenance : Naturel de cactus » (au lieu d'un volume).
 - Shampoing solide : INCI et spécifications (liquide visqueux, 250 ml) qui ne correspondent pas à un shampoing solide.
 - Soin capillaire : la description commence par « Le Shampoing au Romarin ».

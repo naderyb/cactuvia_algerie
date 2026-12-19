@@ -15,7 +15,7 @@ export default function Header() {
   return (
     <header className="site-header fixed inset-x-0 top-0 z-40">
       <div className="mx-auto flex h-18 max-w-[1500px] items-center justify-between gap-6 px-5 md:px-10">
-        <Link href="/" aria-label="Cactuvia — accueil" className="shrink-0">
+        <Link href="/" aria-label="Cactuvia - accueil" className="shrink-0">
           <Brand kind="logo" className="h-11 md:h-12" />
         </Link>
         <nav aria-label="Principale" className="hidden md:block">

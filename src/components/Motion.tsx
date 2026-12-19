@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
 /**
- * The only animation runtime of the site — mounted once in the layout, renders nothing.
+ * The only animation runtime of the site - mounted once in the layout, renders nothing.
  *  - one IntersectionObserver adds `.is-in` to [data-reveal], .split, .curtain, .script, .frieze
  *  - one delegated pointermove drives every [data-tilt] (3D tilt + glare) through CSS variables
  *  - one passive scroll listener (rAF-throttled) feeds --sp (0→1) to [data-scroll] sections
@@ -35,7 +35,9 @@ export default function Motion() {
 
   // Tilt + scroll progress: global listeners, attached once.
   useEffect(() => {
-    requestAnimationFrame(() => document.documentElement.classList.add("is-ready")); // hero entrance
+    requestAnimationFrame(() =>
+      document.documentElement.classList.add("is-ready"),
+    ); // hero entrance
     const fine = matchMedia("(pointer: fine)").matches;
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let current: HTMLElement | null = null;
@@ -69,12 +71,14 @@ export default function Motion() {
       requestAnimationFrame(() => {
         ticking = false;
         const vh = innerHeight;
-        document.querySelectorAll<HTMLElement>("[data-scroll]").forEach((el) => {
-          const r = el.getBoundingClientRect();
-          if (r.bottom < 0 || r.top > vh) return;
-          const p = Math.min(1, Math.max(0, (vh - r.top) / (r.height + vh)));
-          el.style.setProperty("--sp", p.toFixed(4));
-        });
+        document
+          .querySelectorAll<HTMLElement>("[data-scroll]")
+          .forEach((el) => {
+            const r = el.getBoundingClientRect();
+            if (r.bottom < 0 || r.top > vh) return;
+            const p = Math.min(1, Math.max(0, (vh - r.top) / (r.height + vh)));
+            el.style.setProperty("--sp", p.toFixed(4));
+          });
       });
     };
 
