@@ -6,7 +6,7 @@ import Seal from "@/components/Seal";
 import { Brand, Frieze, Script, Split } from "@/components/Text";
 import {
   gammes,
-  partenaires,
+  // partenaires,
   philosophie,
   tagline,
   valeurs,
@@ -378,7 +378,7 @@ export default function Home() {
             />{" "}
             {philosophie.promise.after}
           </p>
-          <Frieze className="mx-auto mt-14 max-w-md text-violet/40 [--h:10px]" />
+          {/* <Frieze className="mx-auto mt-14 max-w-md text-violet/40 [--h:10px]" />
           <div className="mt-14">
             <p className="eyebrow text-violet/55">{partenaires.title}</p>
             <ul className="mt-5 flex justify-center gap-10 font-sans text-lg tracking-[0.2em]">
@@ -386,7 +386,7 @@ export default function Home() {
                 <li key={p.name}>{p.name}</li>
               ))}
             </ul>
-          </div>
+          </div> */}
         </div>
         <div
           aria-hidden
