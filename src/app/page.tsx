@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import ProductCard from "@/components/ProductCard";
 import Seal from "@/components/Seal";
-import Showcase, { type Slide } from "@/components/Showcase";
+// import Showcase, { type Slide } from "@/components/Showcase";
 import { Brand, Frieze, Script, Split } from "@/components/Text";
 import {
   gammes,
@@ -19,7 +19,7 @@ import {
   byGamme,
   img,
   ritualProducts,
-  toLine,
+  // toLine,
 } from "@/lib/products";
 
 const SCRIPT_LABEL = {
@@ -44,14 +44,14 @@ const SELECTION = [
 
 export default function Home() {
   const ritual = ritualProducts();
-  const slides: Slide[] = ritual.map((p) => ({
-    line: toLine(p),
-    gamme: p.gamme,
-    description: p.description,
-    origine: p.badges.origine,
-    cut: { src: img(p, "cut"), w: p.images.cut![0], h: p.images.cut![1] },
-    bg: img(p, "bg"),
-  }));
+  // const slides: Slide[] = ritual.map((p) => ({
+  //   line: toLine(p),
+  //   gamme: p.gamme,
+  //   description: p.description,
+  //   origine: p.badges.origine,
+  //   cut: { src: img(p, "cut"), w: p.images.cut![0], h: p.images.cut![1] },
+  //   bg: img(p, "bg"),
+  // }));
   const selection = SELECTION.map(
     (s) => allProducts().find((p) => p.slug === s)!,
   ).filter(Boolean);
@@ -103,9 +103,9 @@ export default function Home() {
               >
                 Découvrir la boutique
               </Link>
-              <a href="#rituel" className="eyebrow link-u pb-1">
+              {/* <a href="#rituel" className="eyebrow link-u pb-1">
                 Le rituel
-              </a>
+              </a> */}
             </div>
           </div>
 
@@ -199,10 +199,11 @@ export default function Home() {
         </div>
       </div>
 
-      {/* ───────────── RITUEL - one product at a time ───────────── */}
+      {/*
       <div id="rituel">
         <Showcase slides={slides} />
       </div>
+      */}
 
       {/* ───────────── GAMMES ───────────── */}
       <section className="mx-auto max-w-[1500px] px-5 py-28 md:px-10 md:py-36">
