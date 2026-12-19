@@ -10,11 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-<<<<<<< HEAD
     "next": "^16.5.3",
-=======
-    "next": "15.5.9",
->>>>>>> 7eb79037931cf724d43ef73fb79be7251218ce51
     "react": "19.1.1",
     "react-dom": "19.1.1",
     "server-only": "0.0.1"
