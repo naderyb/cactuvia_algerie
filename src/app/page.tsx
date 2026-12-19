@@ -62,7 +62,7 @@ export default function Home() {
     <>
       {/* ───────────── HERO - « la maison » : arches, calligraphie, sceau ───────────── */}
       <section data-scroll className="relative overflow-hidden">
-        <div className="mx-auto grid min-h-svh max-w-[1500px] items-center gap-14 px-5 pt-28 pb-20 md:grid-cols-[1.05fr_1fr] md:gap-10 md:px-10 md:pt-24">
+        <div className="mx-auto grid min-h-svh max-w-375 items-center gap-14 px-5 pt-28 pb-20 md:grid-cols-[1.05fr_1fr] md:gap-10 md:px-10 md:pt-24">
           <div className="relative z-10">
             <p
               data-reveal
@@ -84,7 +84,7 @@ export default function Home() {
             <p
               data-reveal
               style={{ "--delay": "650ms" } as React.CSSProperties}
-              className="mt-8 max-w-[29rem] text-[1rem] leading-8 text-violet/75"
+              className="mt-8 max-w-116 text-[1rem] leading-8 text-violet/75"
             >
               {philosophie.promise.before} figuier de barbarie{" "}
               {philosophie.promise.after}

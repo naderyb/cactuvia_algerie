@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cactuvia - boutique en ligne
 
 Next.js 15 (App Router) · React 19 · Tailwind CSS 4. Aucune librairie d'UI ni d'animation.
@@ -63,3 +64,6 @@ Snapshots de prix/nom dans `order_items` : la commande reste juste même si le p
 - Lien « linkt.ree/Cactuvia » (probablement linktr.ee).
 
 **Polices** : Kalissa (calligraphie) et Avenir sont des polices commerciales. Les mots en Kalissa sont repris en SVG depuis le PDF ; pour écrire de nouveaux textes en Kalissa, il faut une licence web.
+=======
+
+>>>>>>> 7eb79037931cf724d43ef73fb79be7251218ce51
