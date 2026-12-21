@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { Brand } from "./Text";
 import CartButton from "./CartButton";
+import MobileNav from "./MobileNav";
 
-const NAV = [
+export const NAV = [
   { href: "/boutique", label: "Boutique" },
   { href: "/boutique/visage", label: "Visage" },
   { href: "/boutique/cheveux", label: "Cheveux" },
@@ -29,7 +30,10 @@ export default function Header() {
             ))}
           </ul>
         </nav>
-        <CartButton />
+        <div className="flex items-center gap-3">
+          <CartButton />
+          <MobileNav items={NAV} />
+        </div>
       </div>
     </header>
   );
