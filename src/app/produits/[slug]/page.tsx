@@ -6,6 +6,7 @@ import AddToCart from "@/components/AddToCart";
 import ProductCard from "@/components/ProductCard";
 import { Split } from "@/components/Text";
 import { gammes } from "@/data/brand";
+import { PRICES_ARE_PLACEHOLDERS } from "@/data/config";
 import { price } from "@/lib/format";
 import { allProducts, byGamme, bySlug, img, toLine, type Product } from "@/lib/products";
 
@@ -54,7 +55,7 @@ const SECTIONS: { title: string; render: (p: Product) => React.ReactNode }[] = [
       <dl className="grid grid-cols-2 gap-x-6 gap-y-3 text-sm">
         {Object.entries(p.specs).map(([k, v]) => (
           <div key={k} className="border-b border-violet/10 pb-2">
-            <dt className="text-violet/55">{k}</dt>
+            <dt className="text-violet/70">{k}</dt>
             <dd className="font-sans">{v}</dd>
           </div>
         ))}
@@ -75,7 +76,10 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
     description: p.description,
     image: img(p, "card"),
     brand: { "@type": "Brand", name: "Cactuvia" },
-    offers: { "@type": "Offer", priceCurrency: "DZD", price: p.prix, availability: p.stock > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock" },
+    // Prices/stock are placeholders: never publish them to search engines until they are final.
+    ...(PRICES_ARE_PLACEHOLDERS
+      ? {}
+      : { offers: { "@type": "Offer", priceCurrency: "DZD", price: p.prix, availability: p.stock > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock" } }),
   };
 
   return (
@@ -109,13 +113,13 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
         </div>
 
         <div>
-          <nav aria-label="Fil d’Ariane" className="eyebrow text-violet/55">
+          <nav aria-label="Fil d’Ariane" className="eyebrow text-violet/70">
             <Link className="link-u" href="/boutique">Boutique</Link> / <Link className="link-u" href={`/boutique/${p.gamme}`}>{gammes[p.gamme].title}</Link>
           </nav>
           <Split as="h1" text={p.nom} className="mt-5 block font-sans text-[clamp(2.2rem,4.6vw,4rem)] font-thin" />
           <div data-reveal className="mt-5 flex items-baseline gap-5">
             <span className="font-sans text-3xl font-light">{price(p.prix)}</span>
-            <span className="text-violet/60">{p.specs.Contenance}</span>
+            <span className="text-violet/70">{p.specs.Contenance}</span>
           </div>
 
           <ul data-reveal className="mt-7 flex flex-wrap gap-2 text-xs">
@@ -128,7 +132,7 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
 
           <div data-reveal className="mt-9 max-w-xl">
             <AddToCart line={toLine(p)} withQty />
-            <p className="mt-3 text-xs text-violet/60">Paiement à la livraison · {p.stock > 0 ? "En stock" : "Bientôt de retour"}</p>
+            <p className="mt-3 text-xs text-violet/70">Paiement à la livraison · {p.stock > 0 ? "En stock" : "Bientôt de retour"}</p>
           </div>
 
           <div className="mt-12 max-w-xl border-t border-violet/15">
