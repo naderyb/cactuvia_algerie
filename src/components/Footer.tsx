@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="relative overflow-hidden bg-violet text-creme">
       <Frieze className="text-sauge [--h:12px]" />
-      <div className="mx-auto grid max-w-[1500px] gap-14 px-5 py-20 md:grid-cols-[1.4fr_1fr_1fr] md:px-10">
+      <div className="mx-auto grid max-w-375 gap-14 px-5 py-20 md:grid-cols-[1.4fr_1fr_1fr] md:px-10">
         <div>
           <Brand
             kind="logo"
@@ -50,13 +50,13 @@ export default function Footer() {
           </Link>
         </nav>
       </div>
-      <div className="mx-auto flex max-w-[1500px] items-center justify-between border-t border-creme/10 px-5 py-6 text-xs text-creme/50 md:px-10">
+      <div className="mx-auto flex max-w-375 items-center justify-between border-t border-creme/10 px-5 py-6 text-xs text-creme/60 md:px-10">
         <span>© {new Date().getFullYear()} Cactuvia</span>
         <span>Prix en dinars algériens, toutes taxes comprises.</span>
       </div>
       <Brand
         kind="mono"
-        className="pointer-events-none absolute -right-24 -bottom-24 h-96 text-creme/[0.04]"
+        className="pointer-events-none absolute -right-24 -bottom-24 h-96 text-creme/4"
       />
     </footer>
   );
