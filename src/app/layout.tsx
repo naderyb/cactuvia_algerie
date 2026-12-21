@@ -5,10 +5,11 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Motion from "@/components/Motion";
 import { tagline } from "@/data/brand";
+import { ALLOW_INDEXING } from "@/data/config";
 import "./globals.css";
 
 // Self-hosted at build time by next/font: no request to Google from the visitor's browser
-// (no personal data - the IP - sent abroad, cf. loi 18-07 art. 44).
+// (no personal data - the IP - sent abroad; legal basis to be confirmed by the lawyer, loi 18-07).
 const josefin = Josefin_Sans({
   subsets: ["latin"],
   weight: ["100", "300", "400", "600"],
@@ -29,6 +30,7 @@ export const metadata: Metadata = {
     images: ["/images/site/hero.webp"],
   },
   icons: { icon: "/brand/mono.svg" },
+  robots: ALLOW_INDEXING ? undefined : { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
