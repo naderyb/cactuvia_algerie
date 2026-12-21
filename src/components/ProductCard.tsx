@@ -27,12 +27,12 @@ export default function ProductCard({ p, i = 0, priority = false }: { p: Product
         </div>
       </Link>
       <div className="mt-4 flex flex-1 flex-col">
-        <p className="eyebrow text-violet/55">{p.gamme}</p>
+        <p className="eyebrow text-violet/70">{p.gamme}</p>
         <h3 className="mt-1.5 font-sans text-[0.95rem] tracking-[0.12em]">
           <Link href={`/produits/${p.slug}`} className="link-u">{p.nom}</Link>
         </h3>
         <div className="mt-1 flex items-baseline justify-between text-sm">
-          <span className="text-violet/60">{p.specs.Contenance}</span>
+          <span className="text-violet/70">{p.specs.Contenance}</span>
           <span className="font-sans text-base">{price(p.prix)}</span>
         </div>
         <AddToCart line={toLine(p)} className="mt-4 opacity-100 transition-opacity duration-500 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100" />
