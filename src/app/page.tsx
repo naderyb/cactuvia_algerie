@@ -55,7 +55,7 @@ export default function Home() {
           <div className="relative z-10">
             <p
               data-reveal
-              className="eyebrow flex items-center gap-4 text-violet/60"
+              className="eyebrow flex items-center gap-4 text-violet/70"
             >
               <span aria-hidden className="h-px w-10 bg-orange" />
               Cactuvia | Soins Naturels
@@ -148,10 +148,10 @@ export default function Home() {
                 <span className="block font-sans text-sm tracking-[0.14em]">
                   {featured.nom}
                 </span>
-                <span className="mt-0.5 block text-xs text-orange">
+                <span className="mt-0.5 block text-xs text-violet before:mr-2 before:inline-block before:size-1.5 before:rotate-45 before:bg-orange">
                   {featured.badges.origine} d’origine naturelle
                 </span>
-                <span className="mt-0.5 block text-sm text-violet/60">
+                <span className="mt-0.5 block text-sm text-violet/70">
                   {price(featured.prix)}
                 </span>
               </span>
@@ -243,7 +243,7 @@ export default function Home() {
       >
         <div className="mx-auto grid max-w-375 items-center gap-16 px-5 md:grid-cols-[1.25fr_1fr] md:px-10">
           <div>
-            <p className="eyebrow text-violet/60">{philosophie.title}</p>
+            <p className="eyebrow text-violet/70">{philosophie.title}</p>
             <Script
               word="revenir"
               label="Revenir à l’essentiel"
