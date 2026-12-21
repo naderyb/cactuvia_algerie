@@ -2,11 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import ProductCard from "@/components/ProductCard";
 import Seal from "@/components/Seal";
-// import Showcase, { type Slide } from "@/components/Showcase";
 import { Brand, Frieze, Script, Split } from "@/components/Text";
 import {
   gammes,
-  // partenaires,
   philosophie,
   tagline,
   valeurs,
@@ -19,7 +17,6 @@ import {
   byGamme,
   img,
   ritualProducts,
-  // toLine,
 } from "@/lib/products";
 
 const SCRIPT_LABEL = {
@@ -44,14 +41,6 @@ const SELECTION = [
 
 export default function Home() {
   const ritual = ritualProducts();
-  // const slides: Slide[] = ritual.map((p) => ({
-  //   line: toLine(p),
-  //   gamme: p.gamme,
-  //   description: p.description,
-  //   origine: p.badges.origine,
-  //   cut: { src: img(p, "cut"), w: p.images.cut![0], h: p.images.cut![1] },
-  //   bg: img(p, "bg"),
-  // }));
   const selection = SELECTION.map(
     (s) => allProducts().find((p) => p.slug === s)!,
   ).filter(Boolean);
@@ -103,15 +92,12 @@ export default function Home() {
               >
                 Découvrir la boutique
               </Link>
-              {/* <a href="#rituel" className="eyebrow link-u pb-1">
-                Le rituel
-              </a> */}
             </div>
           </div>
 
           {/* Two arches - the doorways of the old Kabyle house - and the brand seal */}
-          <div className="relative mx-auto w-full max-w-[34rem] md:mr-0">
-            <div className="hero-arch relative ml-auto aspect-[3/4] w-[86%]">
+          <div className="relative mx-auto w-full max-w-136 md:mr-0">
+            <div className="hero-arch relative ml-auto aspect-3/4 w-[86%]">
               <div
                 aria-hidden
                 className="absolute -inset-3 rounded-t-full border border-violet/20"
@@ -128,7 +114,7 @@ export default function Home() {
               </div>
             </div>
             <div
-              className="hero-arch hero-arch--small absolute bottom-[-6%] left-0 aspect-[3/4] w-[40%]"
+              className="hero-arch hero-arch--small absolute bottom-[-6%] left-0 aspect-3/4 w-[40%]"
               style={{ translate: "0 calc(var(--sp, 0) * -90px)" }}
             >
               <div className="arch-clip absolute inset-0 overflow-hidden rounded-t-full border-[6px] border-creme bg-creme shadow-[0_30px_60px_-20px_rgb(92_23_73/0.45)]">
@@ -142,11 +128,11 @@ export default function Home() {
                 />
               </div>
             </div>
-            <Seal className="absolute top-[4%] -left-[2%] size-28 md:size-32" />
+            <Seal className="absolute top-[4%] left-[-2%] size-28 md:size-32" />
             {/* Featured soin: the first thing you can actually buy */}
             <Link
               href={`/produits/${featured.slug}`}
-              className="feat group relative z-10 mt-24 flex w-full items-center gap-4 md:absolute md:right-0 md:-bottom-[9%] md:mt-0 md:w-[19rem] bg-creme/95 p-4 pr-5 shadow-[0_24px_50px_-24px_rgb(92_23_73/0.5)] backdrop-blur"
+              className="feat group relative z-10 mt-24 flex w-full items-center gap-4 md:absolute md:right-0 md:bottom-[-9%] md:mt-0 md:w-76 bg-creme/95 p-4 pr-5 shadow-[0_24px_50px_-24px_rgb(92_23_73/0.5)] backdrop-blur"
             >
               <span className="grid size-16 shrink-0 place-items-center rounded-t-full bg-vert/30">
                 <Image
@@ -155,7 +141,7 @@ export default function Home() {
                   width={featured.images.cut![0]}
                   height={featured.images.cut![1]}
                   sizes="60px"
-                  className="h-13 w-auto transition-transform duration-700 ease-(--ease-out) group-hover:-translate-y-1.5"
+                  className="h-13 w-auto transition-transform duration-700 ease-out group-hover:-translate-y-1.5"
                 />
               </span>
               <span className="flex-1">
@@ -199,14 +185,8 @@ export default function Home() {
         </div>
       </div>
 
-      {/*
-      <div id="rituel">
-        <Showcase slides={slides} />
-      </div>
-      */}
-
       {/* ───────────── GAMMES ───────────── */}
-      <section className="mx-auto max-w-[1500px] px-5 py-28 md:px-10 md:py-36">
+      <section className="mx-auto max-w-375 px-5 py-28 md:px-10 md:py-36">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <Split
             as="h2"
@@ -230,21 +210,21 @@ export default function Home() {
               >
                 <div
                   data-tilt="7"
-                  className="relative aspect-[3/4] overflow-hidden bg-violet"
+                  className="relative aspect-3/4 overflow-hidden bg-violet"
                 >
                   <Image
                     src={`/images/site/${pic}.webp`}
                     alt=""
                     fill
                     sizes="(min-width:1024px) 24vw, (min-width:640px) 48vw, 100vw"
-                    className="object-cover opacity-90 transition-transform duration-[1.8s] ease-(--ease-out) group-hover:scale-110"
+                    className="object-cover opacity-90 transition-transform duration-[1.8s] ease-out group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-linear-to-t from-violet via-violet/20 to-transparent" />
                   <div className="lift absolute inset-x-6 bottom-6 text-creme">
                     <p className="eyebrow text-vert">
                       {byGamme(g).length} soins
                     </p>
-                    <h3 className="mt-2 font-sans text-2xl font-light tracking-[0.1em]">
+                    <h3 className="mt-2 font-sans text-2xl font-light tracking-widest">
                       {gammes[g].title}
                     </h3>
                   </div>
@@ -261,7 +241,7 @@ export default function Home() {
         data-scroll
         className="relative overflow-hidden bg-vert/25 py-28 md:py-40"
       >
-        <div className="mx-auto grid max-w-[1500px] items-center gap-16 px-5 md:grid-cols-[1.25fr_1fr] md:px-10">
+        <div className="mx-auto grid max-w-375 items-center gap-16 px-5 md:grid-cols-[1.25fr_1fr] md:px-10">
           <div>
             <p className="eyebrow text-violet/60">{philosophie.title}</p>
             <Script
@@ -286,7 +266,7 @@ export default function Home() {
               ))}
             </p>
           </div>
-          <div className="curtain relative aspect-[4/5] [--curtain:var(--color-vert)]">
+          <div className="curtain relative aspect-4/5 [--curtain:var(--color-vert)]">
             <Image
               src="/images/site/philosophie.webp"
               alt=""
@@ -299,7 +279,7 @@ export default function Home() {
       </section>
 
       {/* ───────────── SÉLECTION ───────────── */}
-      <section className="mx-auto max-w-[1500px] px-5 py-28 md:px-10 md:py-36">
+      <section className="mx-auto max-w-375 px-5 py-28 md:px-10 md:py-36">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <Split
             as="h2"
@@ -325,9 +305,9 @@ export default function Home() {
       <section className="relative overflow-hidden bg-violet py-28 text-creme md:py-36">
         <Brand
           kind="mono"
-          className="pointer-events-none absolute top-1/2 left-1/2 h-[120%] -translate-1/2 text-creme/[0.025]"
+          className="pointer-events-none absolute top-1/2 left-1/2 h-[120%] -translate-1/2 text-creme/2.5"
         />
-        <div className="relative mx-auto max-w-[1500px] px-5 md:px-10">
+        <div className="relative mx-auto max-w-375 px-5 md:px-10">
           <Split
             as="h2"
             text={valeurs.title}
@@ -374,19 +354,10 @@ export default function Home() {
               word="figuier"
               label="figuier de barbarie"
               delay={300}
-              className="mx-1 -mb-[0.35em] text-orange [--sh:1.9em]"
+              className="mx-1 mb-[-0.35em] text-orange [--sh:1.9em]"
             />{" "}
             {philosophie.promise.after}
           </p>
-          {/* <Frieze className="mx-auto mt-14 max-w-md text-violet/40 [--h:10px]" />
-          <div className="mt-14">
-            <p className="eyebrow text-violet/55">{partenaires.title}</p>
-            <ul className="mt-5 flex justify-center gap-10 font-sans text-lg tracking-[0.2em]">
-              {partenaires.items.map((p) => (
-                <li key={p.name}>{p.name}</li>
-              ))}
-            </ul>
-          </div> */}
         </div>
         <div
           aria-hidden
