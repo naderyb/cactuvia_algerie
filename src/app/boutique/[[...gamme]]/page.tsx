@@ -32,7 +32,7 @@ export default async function Boutique({ params }: { params: Promise<Params> }) 
     <div className="mx-auto max-w-[1500px] px-5 pt-36 pb-28 md:px-10">
       <header className="grid gap-10 md:grid-cols-[1fr_1fr] md:items-end">
         <div>
-          <p className="eyebrow text-violet/55">{g ? "Boutique" : "Catalogue de produits"}</p>
+          <p className="eyebrow text-violet/70">{g ? "Boutique" : "Catalogue de produits"}</p>
           <Split key={g ?? "all"} as="h1" text={g ? gammes[g].title : "NOS PRODUITS"} className="mt-4 block font-sans text-[clamp(2.4rem,6vw,5.4rem)] font-thin" />
         </div>
         {g && <p data-reveal className="max-w-xl text-[0.95rem] leading-7 text-violet/75">{gammes[g].body[0]}</p>}
