@@ -76,7 +76,7 @@ export default function CartDrawer() {
                     >
                       {i.nom}
                     </Link>
-                    <span className="text-xs text-violet/60">
+                    <span className="text-xs text-violet/70">
                       {i.contenance}
                     </span>
                     <div className="mt-auto flex items-center justify-between pt-3">
@@ -110,7 +110,7 @@ export default function CartDrawer() {
                 <span className="eyebrow">Sous-total TTC</span>
                 <span className="text-xl">{price(total(items))}</span>
               </div>
-              <p className="mt-1 text-xs text-violet/60">
+              <p className="mt-1 text-xs text-violet/70">
                 Frais de livraison affichés avant la confirmation.
               </p>
               <Link
