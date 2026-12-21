@@ -5,10 +5,17 @@ import { useSyncExternalStore } from "react";
 // useSyncExternalStore and only re-render when the cart actually changes.
 // Persistence: localStorage, cart content only (no personal data → nothing under law 18-07 here).
 
-export type Line = { slug: string; nom: string; prix: number; contenance: string; stock: number };
+export type Line = {
+  slug: string;
+  nom: string;
+  prix: number;
+  contenance: string;
+  stock: number;
+  image: string;
+};
 export type Item = Line & { qty: number };
 
-const KEY = "cactuvia:cart:v1";
+const KEY = "cactuvia:cart:v2";
 let items: Item[] = [];
 let loaded = false;
 const subs = new Set<() => void>();
@@ -76,3 +83,4 @@ export function useCart() {
 
 export const count = (list: Item[]) => list.reduce((n, i) => n + i.qty, 0);
 export const total = (list: Item[]) => list.reduce((n, i) => n + i.qty * i.prix, 0);
+

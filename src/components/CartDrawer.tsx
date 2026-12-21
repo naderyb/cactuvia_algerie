@@ -61,7 +61,7 @@ export default function CartDrawer() {
               {items.map((i) => (
                 <li key={i.slug} className="flex gap-4 py-5">
                   <Image
-                    src={`/images/products/${i.slug}/card.webp`}
+                    src={i.image}
                     alt=""
                     width={72}
                     height={90}
