@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
+import { CHECKOUT_IS_MOCK } from "@/data/config";
 import { deliveryFee, wilayas } from "@/data/wilayas";
 import { cart, total, useCart } from "@/lib/cart";
 import { price } from "@/lib/format";
 
 /**
- * Loi 18-05 art. 12 - the order goes through three explicit steps:
+ * Three explicit steps (cf. loi 18-05 - article number to verify with the lawyer):
  *   1. the buyer sees the cart, prices TTC, delivery fees and the CGV
  *   2. the buyer fills and REVIEWS the recap
  *   3. the buyer confirms → order is recorded and a reference is shown
@@ -35,8 +36,10 @@ const EMPTY: Form = {
 const PHONE = /^0[567]\d{8}$/;
 
 const field =
-  "w-full border-b border-violet/25 bg-transparent py-3 outline-none transition-colors placeholder:text-violet/35 focus:border-violet";
-const label = "eyebrow text-violet/60";
+  "w-full border-b border-violet/25 bg-transparent py-3 outline-none transition-colors placeholder:text-violet/70 focus:border-violet";
+const label = "eyebrow text-violet/70";
+
+const DEMO_NOTICE = "Commande de démonstration : aucune commande n’est enregistrée ni transmise.";
 
 export default function Checkout() {
   const items = useCart();
@@ -76,13 +79,16 @@ export default function Checkout() {
   if (step === 3 && ref)
     return (
       <div data-reveal className="mx-auto mt-16 max-w-xl text-center">
-        <p className="eyebrow text-orange">Commande enregistrée</p>
+        <p className="eyebrow text-violet">{CHECKOUT_IS_MOCK ? "Démonstration" : "Commande enregistrée"}</p>
         <p className="mt-4 font-sans text-4xl font-thin">Merci.</p>
-        <p className="mt-6 leading-7 text-violet/75">
-          Votre référence :{" "}
-          <strong className="font-sans tracking-[0.15em]">{ref}</strong>. Notre
-          service client vous appellera au {f.tel} pour confirmer la livraison.
-        </p>
+        {CHECKOUT_IS_MOCK ? (
+          <p className="mt-6 leading-7 text-violet/75">{DEMO_NOTICE} Aucune donnée saisie n’a quitté votre navigateur.</p>
+        ) : (
+          <p className="mt-6 leading-7 text-violet/75">
+            Votre référence :{" "}
+            <strong className="font-sans tracking-[0.15em]">{ref}</strong>.
+          </p>
+        )}
         <Link
           href="/boutique"
           className="btn mt-10 border border-violet hover:text-creme"
@@ -106,6 +112,11 @@ export default function Checkout() {
   return (
     <div className="mt-12 grid gap-14 lg:grid-cols-[1.3fr_1fr]">
       <div>
+        {CHECKOUT_IS_MOCK && (
+          <p role="note" className="mb-8 border border-violet/30 bg-violet/5 px-4 py-3 text-sm leading-6">
+            {DEMO_NOTICE}
+          </p>
+        )}
         <ol
           className="mb-10 flex gap-6 font-sans text-[0.7rem] tracking-[0.24em] uppercase"
           aria-label="Étapes"
@@ -114,7 +125,7 @@ export default function Checkout() {
             <li
               key={s}
               aria-current={step === i + 1 ? "step" : undefined}
-              className={step >= i + 1 ? "text-violet" : "text-violet/35"}
+              className={step >= i + 1 ? "text-violet" : "text-violet/70"}
             >
               <span className="mr-2 tabular-nums">0{i + 1}</span>
               {s}
@@ -197,7 +208,7 @@ export default function Checkout() {
                       />
                       {m === "domicile" ? "À domicile" : "Au bureau du livreur"}
                     </span>
-                    <span className="text-sm text-violet/60">
+                    <span className="text-sm text-violet/70">
                       {wIndex >= 0 ? price(deliveryFee(wIndex, m)) : "-"}
                     </span>
                   </label>
@@ -248,7 +259,7 @@ export default function Checkout() {
                 ["Paiement", "À la livraison, en espèces"],
               ].map(([k, v]) => (
                 <div key={k} className="grid grid-cols-[8rem_1fr] gap-4">
-                  <dt className="text-violet/55">{k}</dt>
+                  <dt className="text-violet/70">{k}</dt>
                   <dd>{v}</dd>
                 </div>
               ))}
@@ -304,7 +315,7 @@ export default function Checkout() {
               className="btn bg-violet text-creme"
               style={{ "--fill": "var(--color-orange)" } as React.CSSProperties}
             >
-              Confirmer la commande · {price(sub + fee)}
+              {CHECKOUT_IS_MOCK ? "Terminer la démonstration" : "Confirmer la commande"} · {price(sub + fee)}
             </button>
           </div>
         )}
@@ -316,7 +327,7 @@ export default function Checkout() {
           {items.map((i) => (
             <li key={i.slug} className="flex justify-between gap-4">
               <span>
-                {i.nom} <span className="text-violet/55">× {i.qty}</span>
+                {i.nom} <span className="text-violet/70">× {i.qty}</span>
               </span>
               <span className="shrink-0 font-sans">
                 {price(i.prix * i.qty)}
@@ -361,7 +372,7 @@ function Field({
       </label>
       {children}
       {error && (
-        <p role="alert" className="mt-2 text-sm text-orange">
+        <p role="alert" className="mt-2 flex items-center gap-2 text-sm text-violet before:size-1.5 before:shrink-0 before:rotate-45 before:bg-orange">
           {error}
         </p>
       )}
