@@ -126,33 +126,6 @@ export const empreinte = {
   ],
 };
 
-// export const partenaires = {
-//   title: "NOS PARTENAIRES",
-//   items: [
-//     {
-//       name: "PIERRE CASTEL",
-//       image: "castel",
-//       body: [
-//         "Le Prix Pierre Castel a marqué une étape importante dans le développement de Cactuvia. Au-delà de la distinction elle-même, cette reconnaissance a renforcé la visibilité et la crédibilité de notre marque auprès de nos clients, partenaires et de l’écosystème entrepreneurial.",
-//         "Le soutien financier reçu, suite au prix remporté, nous a permis de réinvestir dans le développement de Cactuvia, notamment dans l’amélioration de nos produits, de nos équipements et de notre image de marque.",
-//         "Mais l’expérience ne s’est pas limitée à cet accompagnement. Elle nous a ouvert les portes de nouveaux événements, salons professionnels et rencontres avec des entrepreneurs, des experts et des partenaires potentiels. Ces occasions nous ont permis d’élargir notre réseau, de faire connaître Cactuvia et de présenter notre démarche à un public plus large.",
-//         "Surtout, cette expérience a renforcé une conviction : notre vision d’une cosmétique algérienne, naturelle, inspirée de nos rituels et éclairée par la science, a sa place et peut trouver son écho bien au-delà de notre territoire.",
-//       ],
-//     },
-//     {
-//       name: "PNUD",
-//       image: "pnud",
-//       body: [
-//         "Notre expérience avec le Programme des Nations Unies pour le développement (PNUD) nous a permis d’aller plus loin dans notre réflexion sur ce que signifie développer Cactuvia de manière responsable.",
-//         "Cet accompagnement nous a aidés à mieux intégrer les dimensions sociale et environnementale dans notre façon de penser l’entreprise : mesurer notre impact, structurer nos actions et réfléchir à la manière dont notre développement peut contribuer à préserver les ressources naturelles, valoriser notre patrimoine végétal et créer de la valeur pour notre communauté.",
-//         "Les échanges avec d’autres entrepreneurs, des experts et des acteurs du développement ont également enrichi notre vision et nous ont permis d’acquérir de nouvelles compétences.",
-//         "Cette expérience nous a surtout rappelé qu’une entreprise ne se construit pas uniquement autour de sa performance économique. Elle laisse aussi une empreinte sur son territoire, sur les personnes et sur la nature qui l’entoure.",
-//         "C’est une réflexion qui accompagne aujourd’hui le développement de Cactuvia et la manière dont nous faisons grandir la marque.",
-//       ],
-//     },
-//   ],
-// };
-
 export const vision = {
   title: "NOTRE VISION",
   body: [
