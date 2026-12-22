@@ -8,3 +8,5 @@ next-env.d.ts
 scripts/
 drizzle/
 drizzle.config.ts
+# add readme.md
+readme.md
