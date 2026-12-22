@@ -33,8 +33,6 @@ export default async function Home() {
               data-reveal
               className="eyebrow flex items-center gap-4 text-violet/70"
             >
-              <span aria-hidden className="h-px w-10 bg-orange" />
-              Cactuvia | Soins Naturels
             </p>
             <h1 className="mt-8 font-sans text-[clamp(2.4rem,5vw,4.8rem)] leading-[1.04] font-thin tracking-[0.02em]">
               <Split text={tagline[0]} className="block" delay={100} />
