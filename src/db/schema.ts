@@ -2,6 +2,7 @@ import { sql } from "drizzle-orm";
 import {
   boolean,
   check,
+  index,
   integer,
   json,
   pgTable,
@@ -69,3 +70,56 @@ export const products = pgTable(
     check("stock_positif", sql`${t.stock} >= 0`),
   ],
 );
+
+/** Tarifs par wilaya (code 1 à 69). `null` = mode non desservi. */
+export const deliveryRates = pgTable("delivery_rates", {
+  wilaya: integer().primaryKey(),
+  domicile: integer(),
+  bureau: integer(),
+});
+
+export const orders = pgTable(
+  "orders",
+  {
+    id: serial().primaryKey(),
+    reference: text().notNull().unique(),
+    idempotencyKey: text("idempotency_key").notNull().unique(),
+    status: text().notNull().default("nouvelle"),
+    nom: text().notNull(),
+    tel: text().notNull(),
+    wilaya: integer().notNull(),
+    commune: text().notNull(),
+    adresse: text().notNull().default(""),
+    mode: text().$type<"domicile" | "bureau">().notNull(),
+    note: text().notNull().default(""),
+    sousTotal: integer("sous_total").notNull(),
+    frais: integer().notNull(),
+    total: integer().notNull(),
+    // Preuve de l’acceptation des CGV et du consentement.
+    cgvVersion: text("cgv_version").notNull(),
+    consentAt: timestamp("consent_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (t) => [index("orders_tel_idx").on(t.tel, t.createdAt)],
+);
+
+/** Nom et prix sont copiés : une commande ne change pas quand le produit change. */
+export const orderItems = pgTable("order_items", {
+  id: serial().primaryKey(),
+  orderId: integer("order_id")
+    .notNull()
+    .references(() => orders.id, { onDelete: "cascade" }),
+  productId: integer("product_id").references(() => products.id, {
+    onDelete: "set null",
+  }),
+  nom: text().notNull(),
+  contenance: text().notNull().default(""),
+  prix: integer().notNull(),
+  qty: integer().notNull(),
+});
+
+export * from "./auth-schema";
