@@ -45,15 +45,44 @@ export const cart = {
     const found = items.find((i) => i.slug === line.slug);
     commit(
       found
-        ? items.map((i) => (i.slug === line.slug ? { ...i, qty: Math.min(max, i.qty + qty) } : i))
+        ? items.map((i) =>
+            i.slug === line.slug
+              ? { ...i, qty: Math.min(max, i.qty + qty) }
+              : i,
+          )
         : [...items, { ...line, qty: Math.min(max, qty) }],
     );
     window.dispatchEvent(new CustomEvent("cart:add", { detail: line.slug }));
   },
   set(slug: string, qty: number) {
-    commit(qty <= 0 ? items.filter((i) => i.slug !== slug) : items.map((i) => (i.slug === slug ? { ...i, qty: Math.min(i.stock, qty) } : i)));
+    commit(
+      qty <= 0
+        ? items.filter((i) => i.slug !== slug)
+        : items.map((i) =>
+            i.slug === slug ? { ...i, qty: Math.min(i.stock, qty) } : i,
+          ),
+    );
   },
   clear: () => commit([]),
+
+  /** Aligne le panier sur les prix et stocks actuels ; retire ce qui n’est plus vendu. */
+  sync(fresh: { slug: string; prix: number; stock: number }[]) {
+    commit(
+      items.flatMap((i) => {
+        const f = fresh.find((x) => x.slug === i.slug);
+        return f && f.stock > 0
+          ? [
+              {
+                ...i,
+                prix: f.prix,
+                stock: f.stock,
+                qty: Math.min(i.qty, f.stock),
+              },
+            ]
+          : [];
+      }),
+    );
+  },
 };
 
 const EMPTY: Item[] = [];
