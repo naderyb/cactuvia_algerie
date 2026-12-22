@@ -84,7 +84,12 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <div className="mx-auto grid max-w-375 gap-12 px-5 pt-28 pb-24 md:grid-cols-[1.05fr_1fr] md:gap-16 md:px-10">
         {/* Visual: ingredient photo in duotone + the soin floating in 3D */}
         <div className="md:sticky md:top-24 md:self-start">
