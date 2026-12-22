@@ -14,7 +14,7 @@ export default function Seal({ className = "" }: { className?: string }) {
           <textPath href="#seal-circle" textLength="236">{text}</textPath>
         </text>
       </svg>
-      <Brand kind="mono" className="h-[34%] text-orange" />
+      <Brand kind="mono" className="h-[34%] text-violet" />
     </div>
   );
 }
