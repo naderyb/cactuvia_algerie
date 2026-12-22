@@ -5,6 +5,5 @@ out
 *.tsbuildinfo
 next-env.d.ts
 /uploads
-scripts/
-drizzle/
-drizzle.config.ts
+*.sql
+scripts
