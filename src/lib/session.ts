@@ -11,9 +11,14 @@ export const getSession = cache(async () =>
 );
 
 /** À appeler dans CHAQUE page et action de l’admin : un layout seul ne protège pas. */
-export async function requireUser(role?: Role) {
+export async function requireUser(
+  role?: Role,
+  options: { allowPasswordChange?: boolean } = {},
+) {
   const session = await getSession();
   if (!session) redirect("/admin/login");
+  if (session.user.mustChangePassword && !options.allowPasswordChange)
+    redirect("/admin/change-password");
   if (role && session.user.role !== role) redirect("/admin");
   return session.user;
 }
