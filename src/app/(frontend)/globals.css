@@ -552,3 +552,22 @@ html:not(.js) .hero-arch .kb {
     animation: none;
   }
 }
+
+/* Impression du bon de commande : seul le bon est imprimé. */
+@media print {
+  .site-header,
+  body > footer,
+  dialog,
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+    min-height: 0 !important;
+  }
+  main > div {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}
