@@ -10,15 +10,19 @@
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
-    "seed": "tsx --env-file=.env.local scripts/seed.ts"
+    "seed": "tsx --env-file=.env.local scripts/seed.ts",
+    "user": "tsx --env-file=.env.local scripts/user.ts",
+    "seed:delivery": "tsx --env-file=.env.local scripts/seed-delivery.ts"
   },
   "dependencies": {
+    "better-auth": "^1.7.31",
     "drizzle-orm": "^0.45.4",
     "next": "^16.5.3",
     "postgres": "^4.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "server-only": "0.0.1",
+    "sharp": "^0.35.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
