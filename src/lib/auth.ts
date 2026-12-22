@@ -6,7 +6,7 @@ import * as schema from "../db/auth-schema";
 
 export const auth = betterAuth({
   database: drizzleAdapter(db, { provider: "pg", schema }),
-  // Pas d’inscription publique : les comptes sont créés avec scripts/user.ts.
+  // Pas d’inscription publique : script au bootstrap, puis création par l’admin.
   emailAndPassword: {
     enabled: true,
     disableSignUp: true,
@@ -15,6 +15,11 @@ export const auth = betterAuth({
   user: {
     additionalFields: {
       role: { type: "string", defaultValue: "gestionnaire", input: false },
+      mustChangePassword: {
+        type: "boolean",
+        defaultValue: false,
+        input: false,
+      },
     },
   },
   session: { expiresIn: 60 * 60 * 8, updateAge: 60 * 60 },
