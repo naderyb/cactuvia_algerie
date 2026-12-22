@@ -4,3 +4,7 @@ out
 .env*
 *.tsbuildinfo
 next-env.d.ts
+/uploads
+scripts/
+drizzle/
+drizzle.config.ts
