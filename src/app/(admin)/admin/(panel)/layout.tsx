@@ -29,6 +29,11 @@ export default async function PanelLayout({
             <Link href="/admin/livraison" className="link-u pb-1">
               Livraison
             </Link>
+            {user.role === "admin" && (
+              <Link href="/admin/utilisateurs" className="link-u pb-1">
+                Comptes
+              </Link>
+            )}
           </nav>
           <div className="flex items-center gap-6">
             <span className="hidden font-sans text-sm sm:inline">
