@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Josefin_Sans } from "next/font/google";
 import CartDrawer from "@/components/CartDrawer";
-import Footer from "@/components/Footer";
+// import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Motion from "@/components/Motion";
 import { tagline } from "@/data/brand";
@@ -62,7 +62,7 @@ export default function RootLayout({
         </a>
         <Header />
         <main id="contenu">{children}</main>
-        <Footer />
+        {/* <Footer /> */}
         <CartDrawer />
         <Motion />
       </body>
