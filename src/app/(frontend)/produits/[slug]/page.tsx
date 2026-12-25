@@ -5,17 +5,16 @@ import { notFound } from "next/navigation";
 import AddToCart from "@/components/AddToCart";
 import ProductCard from "@/components/ProductCard";
 import { Split } from "@/components/Text";
-import { gammes } from "@/data/brand";
 import { PRICES_ARE_PLACEHOLDERS } from "@/data/config";
 import { price } from "@/lib/format";
-import { allProducts, byGamme, bySlug, img, toLine, type Product } from "@/lib/products";
+import { allGammes, allProducts, byGamme, bySlug, img, toLine, type Product } from "@/lib/products";
 
 type Params = { slug: string };
 
-export const dynamicParams = false;
-export const generateStaticParams = () => allProducts().map((p) => ({ slug: p.slug }));
+export const dynamicParams = true;
+export const generateStaticParams = async () => (await allProducts()).map((p) => ({ slug: p.slug }));
 
-const get = async (params: Promise<Params>) => bySlug((await params).slug) ?? notFound();
+const get = async (params: Promise<Params>) => (await bySlug((await params).slug)) ?? notFound();
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const p = await get(params);
@@ -67,8 +66,9 @@ const SECTIONS: { title: string; render: (p: Product) => React.ReactNode }[] = [
 
 export default async function ProductPage({ params }: { params: Promise<Params> }) {
   const p = await get(params);
-  const related = byGamme(p.gamme).filter((r) => r.slug !== p.slug).slice(0, 4);
-  const hasCut = Boolean(p.images.cut);
+  const gamme = (await allGammes()).find((g) => g.slug === p.gamme);
+  const related = (await byGamme(p.gamme)).filter((r) => r.slug !== p.slug).slice(0, 4);
+  const hasCut = Boolean(p.images.cut && p.images.bg);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -84,11 +84,16 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div className="mx-auto grid max-w-[1500px] gap-12 px-5 pt-28 pb-24 md:grid-cols-[1.05fr_1fr] md:gap-16 md:px-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
+      <div className="mx-auto grid max-w-375 gap-12 px-5 pt-28 pb-24 md:grid-cols-[1.05fr_1fr] md:gap-16 md:px-10">
         {/* Visual: ingredient photo in duotone + the soin floating in 3D */}
         <div className="md:sticky md:top-24 md:self-start">
-          <div data-tilt="6" className={`${hasCut ? "duo" : "bg-violet/5"} relative aspect-[4/5] overflow-hidden`} style={{ "--duo": "var(--color-violet)", "--duo-top": "var(--color-vert)" } as React.CSSProperties}>
+          <div data-tilt="6" className={`${hasCut ? "duo" : "bg-violet/5"} relative aspect-4/5 overflow-hidden`} style={{ "--duo": "var(--color-violet)", "--duo-top": "var(--color-vert)" } as React.CSSProperties}>
             {hasCut ? (
               <>
                 <Image src={img(p, "bg")} alt="" fill priority sizes="(min-width:768px) 50vw, 100vw" className="object-cover" />
@@ -96,12 +101,12 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
                   <Image
                     src={img(p, "cut")}
                     alt={p.nom}
-                    width={p.images.cut![0]}
-                    height={p.images.cut![1]}
+                    width={p.images.cut!.w}
+                    height={p.images.cut!.h}
                     priority
                     sizes="(min-width:768px) 30vw, 70vw"
                     className="float h-auto max-h-full w-auto drop-shadow-[0_40px_30px_rgb(92_23_73/0.6)]"
-                    style={{ maxWidth: p.images.cut![0] * 1.6 }}
+                    style={{ maxWidth: p.images.cut!.w * 1.6 }}
                   />
                 </div>
               </>
@@ -114,7 +119,7 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
 
         <div>
           <nav aria-label="Fil d’Ariane" className="eyebrow text-violet/70">
-            <Link className="link-u" href="/boutique">Boutique</Link> / <Link className="link-u" href={`/boutique/${p.gamme}`}>{gammes[p.gamme].title}</Link>
+            <Link className="link-u" href="/boutique">Boutique</Link> / <Link className="link-u" href={`/boutique/${p.gamme}`}>{gamme?.title}</Link>
           </nav>
           <Split as="h1" text={p.nom} className="mt-5 block font-sans text-[clamp(2.2rem,4.6vw,4rem)] font-thin" />
           <div data-reveal className="mt-5 flex items-baseline gap-5">
@@ -123,7 +128,7 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
           </div>
 
           <ul data-reveal className="mt-7 flex flex-wrap gap-2 text-xs">
-            {[`${p.badges.origine} d’origine naturelle`, p.badges.perturbateurs, p.badges.enceinte, p.badges.peau].filter(Boolean).map((b) => (
+            {[p.badges.origine && `${p.badges.origine} d’origine naturelle`, p.badges.perturbateurs, p.badges.enceinte, p.badges.peau].filter(Boolean).map((b) => (
               <li key={b} className="rounded-full border border-violet/20 px-3.5 py-1.5">{b}</li>
             ))}
           </ul>
@@ -160,8 +165,8 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
       </div>
 
       {related.length > 0 && (
-        <section className="mx-auto max-w-[1500px] border-t border-violet/10 px-5 py-24 md:px-10">
-          <Split as="h2" text={gammes[p.gamme].title} className="font-sans text-[clamp(1.8rem,3.6vw,3rem)] font-thin" />
+        <section className="mx-auto max-w-375 border-t border-violet/10 px-5 py-24 md:px-10">
+          <Split as="h2" text={gamme?.title ?? ""} className="font-sans text-[clamp(1.8rem,3.6vw,3rem)] font-thin" />
           <div className="mt-12 grid grid-cols-2 gap-x-5 gap-y-14 lg:grid-cols-4">
             {related.map((r, i) => (
               <ProductCard key={r.slug} p={r} i={i} />

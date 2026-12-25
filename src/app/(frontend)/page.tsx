@@ -2,22 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import ProductCard from "@/components/ProductCard";
 import Seal from "@/components/Seal";
-import { Brand, Frieze, Script, Split } from "@/components/Text";
-import {
-  gammes,
-  philosophie,
-  tagline,
-  valeurs,
-  type GammeId,
-} from "@/data/brand";
-import { site } from "@/data/media";
+import { Brand, Script, Split } from "@/components/Text";
+import { philosophie, tagline, valeurs } from "@/data/brand";
 import { price } from "@/lib/format";
-import {
-  allProducts,
-  byGamme,
-  img,
-  ritualProducts,
-} from "@/lib/products";
+import { allGammes, allProducts, img } from "@/lib/products";
 
 const SCRIPT_LABEL = {
   sante: "Santé",
@@ -27,24 +15,12 @@ const SCRIPT_LABEL = {
   proximite: "Proximité",
   "savoir-faire": "Savoir-faire",
 } as const;
-const GAMMES = Object.keys(gammes) as GammeId[];
-const SELECTION = [
-  "serum-visage-anti-age",
-  "shampoing-solide",
-  "baume-reparateur-mains-et-pieds",
-  "savon-au-cactus",
-  "masque-capillaire-reparateur",
-  "hydrolat",
-  "deodorant-solide",
-  "savon-au-nila",
-];
 
-export default function Home() {
-  const ritual = ritualProducts();
-  const selection = SELECTION.map(
-    (s) => allProducts().find((p) => p.slug === s)!,
-  ).filter(Boolean);
-  const featured = ritual.find((p) => p.slug === "serum-visage-anti-age")!;
+export default async function Home() {
+  const gammes = await allGammes();
+  const products = await allProducts();
+  const selection = products.filter((p) => p.enSelection).slice(0, 8);
+  const featured = [...selection, ...products].find((p) => p.images.cut);
   const words = philosophie.lead.split(" ");
 
   return (
@@ -57,8 +33,6 @@ export default function Home() {
               data-reveal
               className="eyebrow flex items-center gap-4 text-violet/70"
             >
-              <span aria-hidden className="h-px w-10 bg-orange" />
-              Cactuvia | Soins Naturels
             </p>
             <h1 className="mt-8 font-sans text-[clamp(2.4rem,5vw,4.8rem)] leading-[1.04] font-thin tracking-[0.02em]">
               <Split text={tagline[0]} className="block" delay={100} />
@@ -130,38 +104,40 @@ export default function Home() {
             </div>
             <Seal className="absolute top-[4%] left-[-2%] size-28 md:size-32" />
             {/* Featured soin: the first thing you can actually buy */}
-            <Link
-              href={`/produits/${featured.slug}`}
-              className="feat group relative z-10 mt-24 flex w-full items-center gap-4 md:absolute md:right-0 md:bottom-[-9%] md:mt-0 md:w-76 bg-creme/95 p-4 pr-5 shadow-[0_24px_50px_-24px_rgb(92_23_73/0.5)] backdrop-blur"
-            >
-              <span className="grid size-16 shrink-0 place-items-center rounded-t-full bg-vert/30">
-                <Image
-                  src={img(featured, "cut")}
-                  alt=""
-                  width={featured.images.cut![0]}
-                  height={featured.images.cut![1]}
-                  sizes="60px"
-                  className="h-13 w-auto transition-transform duration-700 ease-out group-hover:-translate-y-1.5"
-                />
-              </span>
-              <span className="flex-1">
-                <span className="block font-sans text-sm tracking-[0.14em]">
-                  {featured.nom}
-                </span>
-                <span className="mt-0.5 block text-xs text-violet before:mr-2 before:inline-block before:size-1.5 before:rotate-45 before:bg-orange">
-                  {featured.badges.origine} d’origine naturelle
-                </span>
-                <span className="mt-0.5 block text-sm text-violet/70">
-                  {price(featured.prix)}
-                </span>
-              </span>
-              <span
-                aria-hidden
-                className="text-xl transition-transform duration-500 group-hover:translate-x-1.5"
+            {featured && (
+              <Link
+                href={`/produits/${featured.slug}`}
+                className="feat group relative z-10 mt-24 flex w-full items-center gap-4 md:absolute md:right-0 md:bottom-[-9%] md:mt-0 md:w-76 bg-creme/95 p-4 pr-5 shadow-[0_24px_50px_-24px_rgb(92_23_73/0.5)] backdrop-blur"
               >
-                →
-              </span>
-            </Link>
+                <span className="grid size-16 shrink-0 place-items-center rounded-t-full bg-vert/30">
+                  <Image
+                    src={img(featured, "cut")}
+                    alt=""
+                    width={featured.images.cut!.w}
+                    height={featured.images.cut!.h}
+                    sizes="60px"
+                    className="h-13 w-auto transition-transform duration-700 ease-out group-hover:-translate-y-1.5"
+                  />
+                </span>
+                <span className="flex-1">
+                  <span className="block font-sans text-sm tracking-[0.14em]">
+                    {featured.nom}
+                  </span>
+                  <span className="mt-0.5 block text-xs text-violet before:mr-2 before:inline-block before:size-1.5 before:rotate-45 before:bg-orange">
+                    {featured.badges.origine} d’origine naturelle
+                  </span>
+                  <span className="mt-0.5 block text-sm text-violet/70">
+                    {price(featured.prix)}
+                  </span>
+                </span>
+                <span
+                  aria-hidden
+                  className="text-xl transition-transform duration-500 group-hover:translate-x-1.5"
+                >
+                  →
+                </span>
+              </Link>
+            )}
           </div>
         </div>
       </section>
@@ -174,9 +150,9 @@ export default function Home() {
         <div className="marquee flex w-max font-sans text-sm tracking-[0.32em] whitespace-nowrap uppercase">
           {[0, 1].map((k) => (
             <div key={k} className="flex gap-12 pr-12">
-              {[...GAMMES, ...GAMMES].map((g, i) => (
+              {[...gammes, ...gammes].map((g, i) => (
                 <span key={i} className="flex items-center gap-12">
-                  {gammes[g].title}
+                  {g.title}
                   <span className="size-1.5 rotate-45 bg-vert" />
                 </span>
               ))}
@@ -194,45 +170,42 @@ export default function Home() {
             className="font-sans text-[clamp(2.2rem,5vw,4.5rem)] font-thin"
           />
           <Link href="/boutique" className="eyebrow link-u pb-1">
-            Toute la boutique · {allProducts().length} soins
+            Toute la boutique · {products.length} soins
           </Link>
         </div>
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {GAMMES.map((g, i) => {
-            const pic = gammes[g].image as keyof typeof site;
-            return (
-              <Link
-                key={g}
-                href={`/boutique/${g}`}
-                data-reveal
-                style={{ "--delay": `${i * 110}ms` } as React.CSSProperties}
-                className="group block"
+          {gammes.map((g, i) => (
+            <Link
+              key={g.slug}
+              href={`/boutique/${g.slug}`}
+              data-reveal
+              style={{ "--delay": `${i * 110}ms` } as React.CSSProperties}
+              className="group block"
+            >
+              <div
+                data-tilt="7"
+                className="relative aspect-3/4 overflow-hidden bg-violet"
               >
-                <div
-                  data-tilt="7"
-                  className="relative aspect-3/4 overflow-hidden bg-violet"
-                >
-                  <Image
-                    src={`/images/site/${pic}.webp`}
-                    alt=""
-                    fill
-                    sizes="(min-width:1024px) 24vw, (min-width:640px) 48vw, 100vw"
-                    className="object-cover opacity-90 transition-transform duration-[1.8s] ease-out group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-linear-to-t from-violet via-violet/20 to-transparent" />
-                  <div className="lift absolute inset-x-6 bottom-6 text-creme">
-                    <p className="eyebrow text-vert">
-                      {byGamme(g).length} soins
-                    </p>
-                    <h3 className="mt-2 font-sans text-2xl font-light tracking-widest">
-                      {gammes[g].title}
-                    </h3>
-                  </div>
-                  <div className="glare pointer-events-none absolute inset-0" />
+                <Image
+                  src={g.image?.src ?? "/images/site/cactus.webp"}
+                  alt=""
+                  fill
+                  sizes="(min-width:1024px) 24vw, (min-width:640px) 48vw, 100vw"
+                  className="object-cover opacity-90 transition-transform duration-[1.8s] ease-out group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-linear-to-t from-violet via-violet/20 to-transparent" />
+                <div className="lift absolute inset-x-6 bottom-6 text-creme">
+                  <p className="eyebrow text-vert">
+                    {products.filter((p) => p.gamme === g.slug).length} soins
+                  </p>
+                  <h3 className="mt-2 font-sans text-2xl font-light tracking-widest">
+                    {g.title}
+                  </h3>
                 </div>
-              </Link>
-            );
-          })}
+                <div className="glare pointer-events-none absolute inset-0" />
+              </div>
+            </Link>
+          ))}
         </div>
       </section>
 

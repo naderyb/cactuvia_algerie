@@ -1,19 +1,22 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
-import { CHECKOUT_IS_MOCK } from "@/data/config";
-import { deliveryFee, wilayas } from "@/data/wilayas";
+import { useRef, useState } from "react";
+import { placeOrder } from "@/app/(frontend)/commande/actions";
+import { wilayas } from "@/data/wilayas";
 import { cart, total, useCart } from "@/lib/cart";
 import { price } from "@/lib/format";
+import type { Receipt } from "@/lib/receipt";
+import OrderReceipt from "./OrderReceipt";
+
+export type Rates = Record<
+  number,
+  { domicile: number | null; bureau: number | null }
+>;
 
 /**
- * Three explicit steps (cf. loi 18-05 - article number to verify with the lawyer):
- *   1. the buyer sees the cart, prices TTC, delivery fees and the CGV
- *   2. the buyer fills and REVIEWS the recap
- *   3. the buyer confirms → order is recorded and a reference is shown
- * Loi 18-07 - only the data needed to deliver is collected (no e-mail, no birth date),
- * with a separate, unticked consent box and a link to the full notice.
- * MOCK: nothing leaves the browser yet. Replace `submit` with a Server Action once the DB exists.
+ * Trois étapes : livraison, vérification, confirmation.
+ * Loi 18-07 : seules les données nécessaires à la livraison sont demandées.
+ * Les prix affichés ici sont indicatifs : le serveur les recalcule.
  */
 type Form = {
   nom: string;
@@ -39,19 +42,21 @@ const field =
   "w-full border-b border-violet/25 bg-transparent py-3 outline-none transition-colors placeholder:text-violet/70 focus:border-violet";
 const label = "eyebrow text-violet/70";
 
-const DEMO_NOTICE = "Commande de démonstration : aucune commande n’est enregistrée ni transmise.";
-
-export default function Checkout() {
+export default function Checkout({ rates }: { rates: Rates }) {
   const items = useCart();
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [f, setF] = useState<Form>(EMPTY);
   const [cgv, setCgv] = useState(false);
   const [rgpd, setRgpd] = useState(false);
-  const [ref, setRef] = useState<string | null>(null);
+  const [receipt, setReceipt] = useState<Receipt | null>(null);
+  const [serverError, setServerError] = useState("");
+  const [pending, setPending] = useState(false);
+  const key = useRef("");
   const [errors, setErrors] = useState<Partial<Record<keyof Form, string>>>({});
 
   const wIndex = wilayas.indexOf(f.wilaya as (typeof wilayas)[number]);
-  const fee = wIndex >= 0 ? deliveryFee(wIndex, f.mode) : 0;
+  const rate = rates[wIndex + 1];
+  const fee = rate?.[f.mode] ?? null;
   const sub = total(items);
   const set = <K extends keyof Form>(k: K, v: Form[K]) =>
     setF((x) => ({ ...x, [k]: v }));
@@ -65,43 +70,55 @@ export default function Checkout() {
     if (!f.commune.trim()) e.commune = "Indiquez votre commune.";
     if (f.mode === "domicile" && f.adresse.trim().length < 6)
       e.adresse = "Indiquez votre adresse de livraison.";
+    if (wIndex >= 0 && fee === null)
+      e.mode = "Mode indisponible dans cette wilaya.";
     setErrors(e);
     return Object.keys(e).length === 0;
   };
 
-  const submit = () => {
-    // TODO(server): POST to a Server Action → insert order + order_items + consent log, decrement stock.
-    setRef(`CV-${Date.now().toString(36).toUpperCase().slice(-6)}`);
-    cart.clear();
-    setStep(3);
+  const submit = async () => {
+    if (fee === null) return;
+    // Même clé si on reclique : la commande n’est enregistrée qu’une fois.
+    key.current ||= Array.from(
+      crypto.getRandomValues(new Uint8Array(16)),
+      (b) => b.toString(16).padStart(2, "0"),
+    ).join("");
+    setPending(true);
+    setServerError("");
+    try {
+      const result = await placeOrder({
+        ...f,
+        key: key.current,
+        wilaya: wIndex + 1,
+        cgv: cgv as true,
+        consent: rgpd as true,
+        expectedTotal: sub + fee,
+        items: items.map((i) => ({ slug: i.slug, qty: i.qty })),
+      });
+      if (result.ok) {
+        setReceipt(result.receipt);
+        cart.clear();
+        setStep(3);
+      } else {
+        if (result.lines) cart.sync(result.lines);
+        setServerError(result.error);
+      }
+    } catch {
+      setServerError("Connexion impossible. Réessayez.");
+    }
+    setPending(false);
   };
 
-  if (step === 3 && ref)
-    return (
-      <div data-reveal className="mx-auto mt-16 max-w-xl text-center">
-        <p className="eyebrow text-violet">{CHECKOUT_IS_MOCK ? "Démonstration" : "Commande enregistrée"}</p>
-        <p className="mt-4 font-sans text-4xl font-thin">Merci.</p>
-        {CHECKOUT_IS_MOCK ? (
-          <p className="mt-6 leading-7 text-violet/75">{DEMO_NOTICE} Aucune donnée saisie n’a quitté votre navigateur.</p>
-        ) : (
-          <p className="mt-6 leading-7 text-violet/75">
-            Votre référence :{" "}
-            <strong className="font-sans tracking-[0.15em]">{ref}</strong>.
-          </p>
-        )}
-        <Link
-          href="/boutique"
-          className="btn mt-10 border border-violet hover:text-creme"
-          style={{ "--fill": "var(--color-violet)" } as React.CSSProperties}
-        >
-          Continuer mes achats
-        </Link>
-      </div>
-    );
+  if (step === 3 && receipt) return <OrderReceipt receipt={receipt} />;
 
   if (items.length === 0)
     return (
       <div className="mt-16">
+        {serverError && (
+          <p role="alert" className="mb-4">
+            {serverError}
+          </p>
+        )}
         <p className="text-violet/70">Votre panier est vide.</p>
         <Link href="/boutique" className="btn mt-8 bg-violet text-creme">
           Découvrir la boutique
@@ -112,11 +129,6 @@ export default function Checkout() {
   return (
     <div className="mt-12 grid gap-14 lg:grid-cols-[1.3fr_1fr]">
       <div>
-        {CHECKOUT_IS_MOCK && (
-          <p role="note" className="mb-8 border border-violet/30 bg-violet/5 px-4 py-3 text-sm leading-6">
-            {DEMO_NOTICE}
-          </p>
-        )}
         <ol
           className="mb-10 flex gap-6 font-sans text-[0.7rem] tracking-[0.24em] uppercase"
           aria-label="Étapes"
@@ -209,11 +221,20 @@ export default function Checkout() {
                       {m === "domicile" ? "À domicile" : "Au bureau du livreur"}
                     </span>
                     <span className="text-sm text-violet/70">
-                      {wIndex >= 0 ? price(deliveryFee(wIndex, m)) : "-"}
+                      {wIndex < 0
+                        ? "-"
+                        : rate?.[m] == null
+                          ? "Indisponible"
+                          : price(rate[m])}
                     </span>
                   </label>
                 ))}
               </div>
+              {errors.mode && (
+                <p role="alert" className="mt-2 text-sm">
+                  {errors.mode}
+                </p>
+              )}
             </fieldset>
             {f.mode === "domicile" && (
               <Field id="adresse" label="Adresse" error={errors.adresse}>
@@ -308,20 +329,29 @@ export default function Checkout() {
                 .
               </span>
             </label>
+            {serverError && (
+              <p
+                role="alert"
+                className="border-l-4 border-orange bg-orange/10 p-4 text-sm"
+              >
+                {serverError}
+              </p>
+            )}
             <button
               type="button"
-              disabled={!cgv || !rgpd}
+              disabled={!cgv || !rgpd || pending || fee === null}
               onClick={submit}
               className="btn bg-violet text-creme"
               style={{ "--fill": "var(--color-orange)" } as React.CSSProperties}
             >
-              {CHECKOUT_IS_MOCK ? "Terminer la démonstration" : "Confirmer la commande"} · {price(sub + fee)}
+              {pending ? "Envoi…" : "Confirmer la commande"} ·{" "}
+              {price(sub + (fee ?? 0))}
             </button>
           </div>
         )}
       </div>
 
-      <aside className="h-fit bg-violet/[0.04] p-7 lg:sticky lg:top-28">
+      <aside className="h-fit bg-violet/4 p-7 lg:sticky lg:top-28">
         <p className="eyebrow">Récapitulatif</p>
         <ul className="mt-6 grid gap-4 text-sm">
           {items.map((i) => (
@@ -342,11 +372,11 @@ export default function Checkout() {
           </div>
           <div className="flex justify-between">
             <dt>Livraison</dt>
-            <dd>{wIndex >= 0 ? price(fee) : "Selon wilaya"}</dd>
+            <dd>{fee === null ? "Selon wilaya" : price(fee)}</dd>
           </div>
           <div className="mt-2 flex justify-between font-sans text-lg">
             <dt>Total TTC</dt>
-            <dd>{price(sub + fee)}</dd>
+            <dd>{price(sub + (fee ?? 0))}</dd>
           </div>
         </dl>
       </aside>
@@ -372,7 +402,10 @@ function Field({
       </label>
       {children}
       {error && (
-        <p role="alert" className="mt-2 flex items-center gap-2 text-sm text-violet before:size-1.5 before:shrink-0 before:rotate-45 before:bg-orange">
+        <p
+          role="alert"
+          className="mt-2 flex items-center gap-2 text-sm text-violet before:size-1.5 before:shrink-0 before:rotate-45 before:bg-orange"
+        >
           {error}
         </p>
       )}

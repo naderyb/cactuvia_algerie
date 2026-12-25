@@ -1,7 +1,7 @@
 // Single place for "is this real yet?" switches. Flip each one ONLY once the matching work exists.
 
-/** true until orders are stored server-side. While true the checkout says so and nothing is "recorded". */
-export const CHECKOUT_IS_MOCK = true;
+/** À changer à chaque modification des CGV : la version acceptée est enregistrée avec la commande. */
+export const CGV_VERSION = "brouillon-1";
 
 /** true until prices are the client's final prices. While true no price/availability is published in JSON-LD. */
 export const PRICES_ARE_PLACEHOLDERS = true;
