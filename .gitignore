@@ -5,5 +5,3 @@ out
 *.tsbuildinfo
 next-env.d.ts
 /uploads
-*.sql
-scripts
