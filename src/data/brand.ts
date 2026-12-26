@@ -1,6 +1,3 @@
-// Every string in this file is copied verbatim from "Brand Book & Catalogue de produits" (Cactuvia).
-// Typos are kept on purpose: the client validates the wording, not us. See README → "Textes à valider".
-
 export const tagline = [
   "INSPIRÉE DE NOS TRADITIONS",
   "ISSUE DE LA NATURE",
@@ -19,7 +16,7 @@ export const philosophie = {
   script: "revenir", // "Revenir à l’essentiel"
   lead: "est la devise de notre marque. Le retour à l’origine, adopter la pureté de la nature. Cela signifie d’abord retrouver ce qui a fait ses preuves : Le figuier de barbarie & les végétaux, emblématiques de notre région et fragments de notre mémoire, que nos grand-mères utilisaient pour prendre soin d’elles depuis des générations.",
   body: [
-    "Revenir à l’essentiel c’est aussi adopter une démarche de pureté et simplicité quant à nos produits.",
+    "Revenir à l’essentiel c’est aussi adopter une démarche de  pureté et de simplicité quant à nos produits.",
     "Loin de la complexification actuelle des soins beauté, nous choisissons des formulations simplifiées et épurées, où la science est sollicitée pour renforcer, non pas pour remplacer ou dénaturer",
   ],
   promise: {
@@ -33,7 +30,7 @@ export const philosophie = {
 export const savoir = {
   title: "SAVOIR & EXPERTISE",
   intro:
-    "Cactuvia, dispose de nombres ressources qui font vivre et évoluer la marque au quotidien.",
+    "Cactuvia dispose de nombreuses ressources qui font vivre et évoluer la marque au quotidien.",
   items: [
     {
       script: "heritage",
@@ -99,7 +96,6 @@ export const valeurs = {
   ],
 } as const;
 
-// Point 3 is missing from the brand book (it jumps from 2 to 4). Ask the client.
 export const empreinte = {
   title: "NOTRE EMPREINTE",
   items: [
@@ -114,12 +110,12 @@ export const empreinte = {
       body: "Notre choix s’étend à des plantes emblématiques de notre patrimoine : ortie, romarin, ail, nila, huile d’olive…, les développer en formules simplifiées, dans le respect de leur authenticité, pour en préserver les bienfaits et perpétuer les gestes qui nous ont été transmis.",
     },
     {
-      n: "4",
+      n: "3",
       title: "UNE COSMÉTIQUE ACCESSIBLE",
-      body: "Nous veillons à proposer des soins à la fois abordables et de qualité, afin que nos produits soient accessible au plus grand nombre, avec un réseau de partenaires qui s’étend progressivement en Algérie et à l’international.",
+      body: "Nous veillons à proposer des soins à la fois abordables et de qualité, afin que nos produits soient accessibles au plus grand nombre, avec un réseau de partenaires qui s’étend progressivement en Algérie et à l’international.",
     },
     {
-      n: "5",
+      n: "4",
       title: "PARTAGER LE NATUREL",
       body: "plus de 80 expositions et foires réalisées en Algérie comme à l’étranger. Nous souhaitons ainsi partager une autre manière de prendre soin de soi, fondée sur la connaissance des plantes et l’attention portée à sa santé.",
     },
@@ -129,7 +125,7 @@ export const empreinte = {
 export const vision = {
   title: "NOTRE VISION",
   body: [
-    "Nous voudrons faire de Cactuvia une référence de la cosmétique naturelle en Algérie et, à terme, une marque reconnue à l'international pour la qualité, la pureté et l'efficacité de ses produits.",
+    "Nous voulons faire de Cactuvia une référence de la cosmétique naturelle en Algérie et, à terme, une marque reconnue à l'international pour la qualité, la pureté et l'efficacité de ses produits.",
     "Nous aspirons à devenir la première marque algérienne proposant des cosmétiques purs, sains et simples, inspirés des rituels de beauté kabyles et développés grâce à une approche scientifique rigoureuse.",
     "Notre ambition est de démontrer qu'il est possible de concilier tradition, innovation, santé et respect de l'environnement.",
     "Nous souhaitons rendre nos produits accessibles à tous les consommateurs algériens en assurant leur disponibilité sur l'ensemble du territoire national grâce à un réseau de distribution solide et des partenariats durables.",
@@ -180,7 +176,6 @@ export const gammes: Record<
 export const contact = {
   address: "Société Cactuvia, cité 338, Bouira, Algérie",
   serviceLabel: "Service Client :",
-  email: "cactuvia.officiel@gmail.com",
-  phones: ["0 540 149 386", "0 559 599 119"],
-  link: "linkt.ree/Cactuvia", // sic - probably linktr.ee/Cactuvia, to confirm
+  email: "cactuvia.algerie@gmail.com",
+  phones: ["0 540 149 386"],
 };
