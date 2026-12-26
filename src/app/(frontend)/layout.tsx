@@ -1,15 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import { Josefin_Sans } from "next/font/google";
 import CartDrawer from "@/components/CartDrawer";
-// import Footer from "@/components/Footer";
+import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Motion from "@/components/Motion";
 import { tagline } from "@/data/brand";
 import { ALLOW_INDEXING } from "@/data/config";
 import "./globals.css";
 
-// Self-hosted at build time by next/font: no request to Google from the visitor's browser
-// (no personal data - the IP - sent abroad; legal basis to be confirmed by the lawyer, loi 18-07).
 const josefin = Josefin_Sans({
   subsets: ["latin"],
   weight: ["100", "300", "400", "600"],
@@ -17,7 +15,11 @@ const josefin = Josefin_Sans({
   display: "swap",
 });
 
-const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.cactuvia.com.dz";
+const SITE = process.env.NEXT_PUBLIC_SITE_URL;
+
+if (!SITE) {
+  throw new Error("NEXT_PUBLIC_SITE_URL must be set");
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -46,7 +48,6 @@ export default function RootLayout({
   return (
     <html lang="fr-DZ" className={josefin.variable} suppressHydrationWarning>
       <head>
-        {/* Animations start hidden only when JS is there to reveal them. */}
         <script
           dangerouslySetInnerHTML={{
             __html: "document.documentElement.classList.add('js')",
@@ -62,7 +63,7 @@ export default function RootLayout({
         </a>
         <Header />
         <main id="contenu">{children}</main>
-        {/* <Footer /> */}
+        <Footer />
         <CartDrawer />
         <Motion />
       </body>
