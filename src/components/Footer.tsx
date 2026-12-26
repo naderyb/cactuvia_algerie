@@ -52,7 +52,6 @@ export default function Footer() {
       </div>
       <div className="mx-auto flex max-w-375 items-center justify-between border-t border-creme/10 px-5 py-6 text-xs text-creme/60 md:px-10">
         <span>© {new Date().getFullYear()} Cactuvia</span>
-        <span>Prix en dinars algériens, toutes taxes comprises.</span>
       </div>
       <Brand
         kind="mono"
