@@ -24,9 +24,6 @@ export default function OrderReceipt({ receipt: r }: { receipt: Receipt }) {
       <p className="no-print eyebrow text-center text-violet">
         Commande enregistrée
       </p>
-      <p className="no-print mt-3 text-center font-sans text-4xl font-thin">
-        Merci.
-      </p>
       <p className="no-print mt-4 text-center text-sm leading-6 text-violet/75">
         Conservez ce bon de commande et votre référence : ils vous seront utiles
         pour toute question sur votre livraison.
