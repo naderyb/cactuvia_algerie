@@ -15,6 +15,7 @@
     "seed:delivery": "tsx --env-file=.env.local scripts/seed-delivery.ts"
   },
   "dependencies": {
+    "@vercel/blob": "^2.9.0",
     "better-auth": "^1.7.32",
     "drizzle-orm": "^0.45.4",
     "next": "^16.5.3",
