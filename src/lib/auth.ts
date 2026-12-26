@@ -6,6 +6,11 @@ import * as schema from "../db/auth-schema";
 
 export const auth = betterAuth({
   database: drizzleAdapter(db, { provider: "pg", schema }),
+  baseURL: process.env.BETTER_AUTH_URL,
+  trustedOrigins: [
+    "https://www.cactuviarituels.com",
+    "https://cactuviarituels.com",
+  ],
   // Pas d’inscription publique : script au bootstrap, puis création par l’admin.
   emailAndPassword: {
     enabled: true,
