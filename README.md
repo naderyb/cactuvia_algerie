@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./public/brand/logo.svg" alt="Cactuvia — soins naturels" width="230" />
+  <img src="./public/brand/logo.svg" alt="Cactuvia - soins naturels" width="230" />
 </p>
 
 <p align="center">
@@ -54,12 +54,12 @@ marque :
 
 Les collections Cactuvia invitent à composer une routine selon ses envies :
 
-| Gamme | Son univers |
-| --- | --- |
-| **Visage** | Des soins inspirés par le figuier de Barbarie et les plantes du terroir. |
+| Gamme       | Son univers                                                              |
+| ----------- | ------------------------------------------------------------------------ |
+| **Visage**  | Des soins inspirés par le figuier de Barbarie et les plantes du terroir. |
 | **Cheveux** | Des rituels capillaires nourris par les traditions végétales de Kabylie. |
-| **Corps** | Des essentiels de soin dans l’esprit de simplicité de la marque. |
-| **Savons** | Une sélection pour retrouver le plaisir des gestes simples. |
+| **Corps**   | Des essentiels de soin dans l’esprit de simplicité de la marque.         |
+| **Savons**  | Une sélection pour retrouver le plaisir des gestes simples.              |
 
 <table>
   <tr>
@@ -88,15 +88,15 @@ ordinateurs.
 
 ### Quelques repères techniques
 
-| Domaine | Technologies |
-| --- | --- |
-| Application web | Next.js, React |
-| Langage | TypeScript |
-| Styles | Tailwind CSS |
-| Données | PostgreSQL, Drizzle ORM |
-| Validation | Zod |
-| Authentification | Better Auth |
-| Traitement d’images | Sharp |
+| Domaine             | Technologies            |
+| ------------------- | ----------------------- |
+| Application web     | Next.js, React          |
+| Langage             | TypeScript              |
+| Styles              | Tailwind CSS            |
+| Données             | PostgreSQL, Drizzle ORM |
+| Validation          | Zod                     |
+| Authentification    | Better Auth             |
+| Traitement d’images | Sharp                   |
 
 Les versions ne sont volontairement pas figées dans ce document : les
 manifestes du projet font référence pour connaître les versions installées.
@@ -130,15 +130,15 @@ boutique, gérer le catalogue et les commandes côté équipe.
 
 ### Repères dans le dépôt
 
-| Dossier | Rôle |
-| --- | --- |
-| `src/app/` | Pages et parcours de la boutique et de l’espace de gestion |
-| `src/components/` | Composants d’interface réutilisables |
-| `src/data/` | Textes de marque et données de référence |
-| `src/db/` | Modèles de données et accès à la base |
-| `src/lib/` | Fonctions liées au catalogue, au panier et aux commandes |
-| `public/` | Logo, photographies et autres ressources visuelles |
-| `drizzle/` | Historique des migrations de base de données |
+| Dossier           | Rôle                                                       |
+| ----------------- | ---------------------------------------------------------- |
+| `src/app/`        | Pages et parcours de la boutique et de l’espace de gestion |
+| `src/components/` | Composants d’interface réutilisables                       |
+| `src/data/`       | Textes de marque et données de référence                   |
+| `src/db/`         | Modèles de données et accès à la base                      |
+| `src/lib/`        | Fonctions liées au catalogue, au panier et aux commandes   |
+| `public/`         | Logo, photographies et autres ressources visuelles         |
+| `drizzle/`        | Historique des migrations de base de données               |
 
 ## Lancer le projet en local
 
@@ -186,16 +186,16 @@ jamais la base de production.
 
 ### Commandes utiles
 
-| Commande | Utilisation |
-| --- | --- |
-| `npm run dev` | Démarrer le serveur de développement |
-| `npm run build` | Vérifier et construire l’application pour la production |
-| `npm run start` | Servir une construction déjà générée |
-| `npm run typecheck` | Vérifier les types TypeScript |
-| `npm run db:generate` | Générer une migration après un changement de modèle |
-| `npm run db:migrate` | Appliquer les migrations à la base configurée |
-| `npm run seed` | Charger le catalogue initial |
-| `npm run seed:delivery` | Charger les tarifs de livraison de démonstration |
+| Commande                | Utilisation                                             |
+| ----------------------- | ------------------------------------------------------- |
+| `npm run dev`           | Démarrer le serveur de développement                    |
+| `npm run build`         | Vérifier et construire l’application pour la production |
+| `npm run start`         | Servir une construction déjà générée                    |
+| `npm run typecheck`     | Vérifier les types TypeScript                           |
+| `npm run db:generate`   | Générer une migration après un changement de modèle     |
+| `npm run db:migrate`    | Appliquer les migrations à la base configurée           |
+| `npm run seed`          | Charger le catalogue initial                            |
+| `npm run seed:delivery` | Charger les tarifs de livraison de démonstration        |
 
 Les migrations sont appliquées explicitement : elles ne sont pas exécutées
 automatiquement pendant la construction de l’application.
@@ -226,5 +226,5 @@ invitées, mais les droits de réutilisation du code et des visuels en dehors du
 projet restent à clarifier avec les mainteneurs.
 
 <p align="center">
-  <strong>Cactuvia — revenir à l’essentiel, naturellement.</strong>
+  <strong>Cactuvia - revenir à l’essentiel, naturellement.</strong>
 </p>
