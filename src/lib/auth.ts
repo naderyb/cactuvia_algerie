@@ -11,7 +11,6 @@ export const auth = betterAuth({
     "https://www.cactuviarituels.com",
     "https://cactuviarituels.com",
   ],
-  // Pas d’inscription publique : script au bootstrap, puis création par l’admin.
   emailAndPassword: {
     enabled: true,
     disableSignUp: true,
