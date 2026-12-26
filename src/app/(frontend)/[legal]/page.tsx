@@ -10,7 +10,6 @@ type Key = keyof typeof legal;
 export const dynamicParams = false;
 export const generateStaticParams = () => Object.keys(legal).map((legal) => ({ legal }));
 
-/** Highlights every [placeholder] so nobody can miss what is still to be filled in. */
 function Filled({ text }: { text: string }) {
   return text.split(/(\[[^\]]+\])/g).map((part, i) =>
     part.startsWith("[") ? (
