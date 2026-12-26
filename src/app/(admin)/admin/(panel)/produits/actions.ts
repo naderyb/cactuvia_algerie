@@ -79,21 +79,31 @@ export async function saveProduct(
   redirect("/admin/produits");
 }
 
-export async function updateStock(id: number, form: FormData) {
-  await requireUser();
-  const stock = productSchema.shape.stock.safeParse(form.get("stock"));
-  if (!stock.success) return;
-  await db
-    .update(products)
-    .set({ stock: stock.data })
-    .where(eq(products.id, id));
-  revalidatePath("/", "layout");
-  revalidatePath("/admin/produits");
-}
-
 export async function deleteProduct(id: number) {
   await requireUser("admin");
   await db.delete(products).where(eq(products.id, id));
   revalidatePath("/", "layout");
   redirect("/admin/produits");
+}
+
+export type OfferState = { error?: string; saved?: boolean };
+
+/** Prix et stock depuis la liste : visibles tout de suite dans la boutique. */
+export async function updateOffer(
+  id: number,
+  _: OfferState,
+  form: FormData,
+): Promise<OfferState> {
+  await requireUser();
+  const prix = productSchema.shape.prix.safeParse(form.get("prix"));
+  const stock = productSchema.shape.stock.safeParse(form.get("stock"));
+  if (!prix.success || !stock.success)
+    return { error: "Prix : entier ≥ 1. Stock : entier ≥ 0." };
+  await db
+    .update(products)
+    .set({ prix: prix.data, stock: stock.data })
+    .where(eq(products.id, id));
+  revalidatePath("/", "layout");
+  revalidatePath("/admin/produits");
+  return { saved: true };
 }
