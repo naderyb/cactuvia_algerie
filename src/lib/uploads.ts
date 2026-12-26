@@ -1,16 +1,17 @@
 import "server-only";
-import { randomUUID } from "node:crypto";
-import { mkdir, writeFile } from "node:fs/promises";
-import path from "node:path";
+import { put } from "@vercel/blob";
 import sharp from "sharp";
 import type { Picture } from "@/db/schema";
 
-export const UPLOADS = path.join(process.cwd(), "uploads");
-const MAX = 4 * 1024 * 1024;
+// Vercel limite le corps d’une requête à 4,5 Mo : 3 images de 1,4 Mo maximum par enregistrement.
+const MAX = 1.4 * 1024 * 1024;
 
 /** Vérifie que c’est une vraie image, la réencode en WebP (métadonnées EXIF/GPS supprimées). */
 export async function saveImage(file: File, name: string): Promise<Picture> {
-  if (file.size > MAX) throw new Error("Image trop lourde (4 Mo maximum).");
+  if (file.size > MAX)
+    throw new Error(
+      "Image trop lourde (1,4 Mo maximum). Réduisez-la ou enregistrez-la en WebP.",
+    );
   const input = sharp(Buffer.from(await file.arrayBuffer()), {
     limitInputPixels: 40_000_000,
   });
@@ -31,8 +32,10 @@ export async function saveImage(file: File, name: string): Promise<Picture> {
     .webp({ quality: 85 })
     .toBuffer({ resolveWithObject: true });
 
-  const filename = `${name}-${randomUUID().slice(0, 8)}.webp`;
-  await mkdir(UPLOADS, { recursive: true });
-  await writeFile(path.join(UPLOADS, filename), data);
-  return { src: `/media/${filename}`, w: info.width, h: info.height };
+  const blob = await put(`produits/${name}.webp`, data, {
+    access: "public",
+    contentType: "image/webp",
+    addRandomSuffix: true,
+  });
+  return { src: blob.url, w: info.width, h: info.height };
 }
