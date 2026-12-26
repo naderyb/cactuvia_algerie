@@ -3,9 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { db } from "@/db";
 import { gammes, products } from "@/db/schema";
-import { price } from "@/lib/format";
+import OfferForm from "@/components/admin/OfferForm";
 import { requireUser } from "@/lib/session";
-import { updateStock } from "./actions";
 
 export const metadata: Metadata = { title: "Produits" };
 
@@ -34,8 +33,7 @@ export default async function ProductsPage() {
             <tr className="eyebrow border-b-2 border-violet text-violet/70">
               <th className="py-3">Produit</th>
               <th>Gamme</th>
-              <th>Prix</th>
-              <th>Stock</th>
+              <th>Prix (DA) · Stock</th>
               <th>État</th>
             </tr>
           </thead>
@@ -51,25 +49,13 @@ export default async function ProductsPage() {
                   </Link>
                 </td>
                 <td>{gamme}</td>
-                <td>{price(p.prix)}</td>
-                <td>
-                  <form
-                    action={updateStock.bind(null, p.id)}
-                    className="flex items-center gap-2"
-                  >
-                    <input
-                      key={p.stock}
-                      name="stock"
-                      type="number"
-                      min={0}
-                      defaultValue={p.stock}
-                      aria-label={`Stock de ${p.nom}`}
-                      className={`w-20 border bg-creme px-2 py-1 ${p.stock <= 3 ? "border-orange" : "border-violet/20"}`}
-                    />
-                    <button type="submit" className="link-u">
-                      OK
-                    </button>
-                  </form>
+                <td className="py-2">
+                  <OfferForm
+                    id={p.id}
+                    nom={p.nom}
+                    prix={p.prix}
+                    stock={p.stock}
+                  />
                 </td>
                 <td>{p.publie ? "Publié" : "Brouillon"}</td>
               </tr>
