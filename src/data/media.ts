@@ -1,4 +1,3 @@
-// Generated from /public (scripts/media.py). Intrinsic sizes avoid layout shift (CLS = 0).
 export const words = {
   "atelier": 2.725,
   "biologiste": 2.899,
