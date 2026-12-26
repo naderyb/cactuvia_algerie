@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { allGammes, allProducts } from "@/lib/products";
 
-const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.cactuvia.com.dz";
+const SITE = process.env.NEXT_PUBLIC_SITE_URL;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const gammes = await allGammes();
