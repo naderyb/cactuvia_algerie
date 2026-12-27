@@ -29,6 +29,9 @@ export default async function PanelLayout({
             <Link href="/admin/livraison" className="link-u pb-1">
               Livraison
             </Link>
+            <Link href="/admin/promotions" className="link-u pb-1">
+              Promotions
+            </Link>
             {user.role === "admin" && (
               <Link href="/admin/statistiques" className="link-u pb-1">
                 Statistiques
