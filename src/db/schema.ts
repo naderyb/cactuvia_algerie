@@ -6,6 +6,7 @@ import {
   integer,
   json,
   pgTable,
+  primaryKey,
   serial,
   text,
   timestamp,
@@ -55,8 +56,13 @@ export const products = pgTable(
     conservation: text().notNull().default(""),
     // `json` (et non `jsonb`) garde l’ordre des caractéristiques.
     specs: json().$type<Record<string, string>>().notNull().default({}),
+    // Badges pour les produits.
     badges: json().$type<Badges>().notNull(),
     images: json().$type<Images>().notNull().default({}),
+    // Promotion : le prix normal reste dans `prix`, la promo est valable de `promoDebut` à `promoFin`.
+    promoPrix: integer("promo_prix"),
+    promoDebut: timestamp("promo_debut", { withTimezone: true }),
+    promoFin: timestamp("promo_fin", { withTimezone: true }),
     createdAt: timestamp("created_at", { withTimezone: true })
       .notNull()
       .defaultNow(),
@@ -68,6 +74,8 @@ export const products = pgTable(
   (t) => [
     check("prix_positif", sql`${t.prix} > 0`),
     check("stock_positif", sql`${t.stock} >= 0`),
+    check("promo_positif", sql`${t.promoPrix} is null or ${t.promoPrix} > 0`),
+    check("promo_periode", sql`${t.promoDebut} is null or ${t.promoFin} is null or ${t.promoDebut} < ${t.promoFin}`),
   ],
 );
 
@@ -123,3 +131,40 @@ export const orderItems = pgTable("order_items", {
 });
 
 export * from "./auth-schema";
+
+export const promotions = pgTable(
+  "promotions",
+  {
+    id: serial().primaryKey(),
+    nom: text().notNull(),
+    gammeId: integer("gamme_id").references(() => gammes.id, {
+      onDelete: "cascade",
+    }),
+    pourcentage: integer().notNull(),
+    debut: timestamp("debut", { withTimezone: true }),
+    fin: timestamp("fin", { withTimezone: true }).notNull(),
+    actif: boolean().notNull().default(true),
+    banniere: boolean().notNull().default(true),
+  },
+  (t) => [check("pourcentage_valide", sql`${t.pourcentage} between 1 and 90`)],
+);
+
+/** Produits ciblés par une promotion « produits choisis » (aucune ligne = promotion de gamme ou de boutique). */
+export const promotionProducts = pgTable(
+  "promotion_products",
+  {
+    promotionId: integer("promotion_id").notNull().references(() => promotions.id, { onDelete: "cascade" }),
+    productId: integer("product_id").notNull().references(() => products.id, { onDelete: "cascade" }),
+  },
+  (t) => [primaryKey({ columns: [t.promotionId, t.productId] })],
+);
+
+/** Bannière du site : une seule ligne (id = 1). */
+export const siteBanner = pgTable("site_banner", {
+  id: integer().primaryKey(),
+  texte: text().notNull().default(""),
+  lien: text().notNull().default(""),
+  actif: boolean().notNull().default(false),
+  debut: timestamp("debut", { withTimezone: true }),
+  fin: timestamp("fin", { withTimezone: true }),
+});
