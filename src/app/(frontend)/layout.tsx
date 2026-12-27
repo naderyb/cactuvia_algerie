@@ -6,7 +6,12 @@ import Header from "@/components/Header";
 import Motion from "@/components/Motion";
 import { tagline } from "@/data/brand";
 import { ALLOW_INDEXING } from "@/data/config";
+import PromoBanner from "@/components/PromoBanner";
+import { getBanner } from "@/lib/banner";
+
 import "./globals.css";
+
+export const revalidate = 300;
 
 const josefin = Josefin_Sans({
   subsets: ["latin"],
@@ -40,11 +45,13 @@ export const viewport: Viewport = {
   colorScheme: "light",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const banner = await getBanner();
+
   return (
     <html lang="fr-DZ" className={josefin.variable} suppressHydrationWarning>
       <head>
@@ -54,13 +61,17 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="paper min-h-dvh">
+      <body
+        className="paper min-h-dvh"
+        data-banner={banner ? "" : undefined}
+      >
         <a
           href="#contenu"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-violet focus:px-4 focus:py-2 focus:text-creme"
         >
           Aller au contenu
         </a>
+        {banner && <PromoBanner texte={banner.texte} lien={banner.lien} />}
         <Header />
         <main id="contenu">{children}</main>
         <Footer />
