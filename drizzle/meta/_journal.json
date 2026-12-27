@@ -29,6 +29,27 @@
       "when": 1797978288537,
       "tag": "0003_add-must-change-password",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1798384816500,
+      "tag": "0004_zippy_hammerhead",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1798411049397,
+      "tag": "0005_parallel_bug",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1798412765067,
+      "tag": "0006_condemned_riptide",
+      "breakpoints": true
     }
   ]
 }
