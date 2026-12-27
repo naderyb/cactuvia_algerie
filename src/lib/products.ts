@@ -10,6 +10,8 @@ import {
   type Picture,
 } from "@/db/schema";
 import type { Line } from "@/lib/cart";
+import { activeCampaigns } from "@/lib/campaigns";
+import { effectivePrice } from "@/lib/promo";
 
 export type Product = {
   slug: string;
@@ -27,7 +29,9 @@ export type Product = {
   badges: Badges;
   images: Images;
   enSelection: boolean;
-  prix: number;
+  prix: number; // prix actuel (promo comprise)
+  ancienPrix?: number; // prix normal, seulement pendant une promotion
+  promoFin?: string; // ISO
   stock: number;
 };
 
@@ -49,6 +53,7 @@ export const allGammes = cache(async (): Promise<Gamme[]> => {
 });
 
 export const allProducts = cache(async (): Promise<Product[]> => {
+  const campaigns = await activeCampaigns();
   const rows = await db
     .select({ p: products, gamme: gammes.slug })
     .from(products)
@@ -57,10 +62,32 @@ export const allProducts = cache(async (): Promise<Product[]> => {
     .orderBy(asc(products.id));
   // Les colonnes internes (id, dates) ne sortent pas d’ici.
   return rows.map(
-    ({ p: { id, gammeId, publie, createdAt, updatedAt, ...p }, gamme }) => ({
-      ...p,
+    ({
+      p: {
+        id,
+        gammeId,
+        publie,
+        createdAt,
+        updatedAt,
+        promoPrix,
+        promoDebut,
+        promoFin,
+        ...p
+      },
       gamme,
-    }),
+    }) => {
+      const e = effectivePrice(
+        { id, prix: p.prix, gammeId, promoPrix, promoDebut, promoFin },
+        campaigns,
+      );
+      return {
+        ...p,
+        prix: e.prix,
+        ancienPrix: e.ancien,
+        promoFin: e.fin?.toISOString(),
+        gamme,
+      };
+    },
   );
 });
 
