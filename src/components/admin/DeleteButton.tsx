@@ -3,8 +3,10 @@ import { useState } from "react";
 
 export default function DeleteButton({
   action,
+  label = "Supprimer ce produit",
 }: {
   action: () => Promise<void>;
+  label?: string;
 }) {
   const [sure, setSure] = useState(false);
   if (!sure)
@@ -14,7 +16,7 @@ export default function DeleteButton({
         onClick={() => setSure(true)}
         className="eyebrow link-u pb-1"
       >
-        Supprimer ce produit
+        {label}
       </button>
     );
   return (
