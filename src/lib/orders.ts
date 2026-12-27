@@ -6,7 +6,9 @@ import { CGV_VERSION } from "@/data/config";
 import { db } from "@/db";
 import { wilayas } from "@/data/wilayas";
 import { deliveryRates, orderItems, orders, products } from "@/db/schema";
+import { activeCampaigns } from "@/lib/campaigns";
 import type { Receipt } from "@/lib/receipt";
+import { effectivePrice } from "@/lib/promo";
 
 const text = (max: number) => z.string().trim().max(max);
 
@@ -124,6 +126,7 @@ export async function createOrder(input: unknown): Promise<OrderResult> {
           "Ce mode de livraison n’est pas disponible dans votre wilaya.",
         );
 
+      const campaigns = await activeCampaigns(tx);
       const lines: Omit<typeof orderItems.$inferInsert, "orderId">[] = [];
       // Ordre fixe : deux commandes simultanées ne se bloquent pas mutuellement.
       for (const item of [...o.items].sort((a, b) =>
@@ -149,7 +152,7 @@ export async function createOrder(input: unknown): Promise<OrderResult> {
           productId: p.id,
           nom: p.nom,
           contenance: p.specs.Contenance ?? "",
-          prix: p.prix,
+          prix: effectivePrice(p, campaigns).prix,
           qty: item.qty,
         });
       }
