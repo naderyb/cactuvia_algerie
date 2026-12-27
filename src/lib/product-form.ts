@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { fromAlgiersInput } from "./promo";
 
 const text = z.string().trim();
 const required = (label: string) => text.min(1, `${label} : obligatoire.`);
@@ -58,3 +59,22 @@ export const productSchema = z.object({
   enceinte: text,
   perturbateurs: text,
 });
+
+/** Champs de promotion du formulaire produit. Prix vide = pas de promotion. La fin est obligatoire. */
+export function parsePromo(form: FormData, prix: number) {
+  const raw = String(form.get("promoPrix") ?? "").trim();
+  if (!raw) return { promoPrix: null, promoDebut: null, promoFin: null };
+  const promoPrix = Number(raw);
+  const debut = fromAlgiersInput(String(form.get("promoDebut") ?? ""));
+  const fin = fromAlgiersInput(String(form.get("promoFin") ?? ""));
+  if (!Number.isInteger(promoPrix) || promoPrix < 1)
+    return { error: "Prix promo : nombre entier, minimum 1." };
+  if (promoPrix >= prix)
+    return { error: "Prix promo : il doit être inférieur au prix normal." };
+  if (debut === undefined || fin === undefined)
+    return { error: "Dates de promotion invalides." };
+  if (!fin) return { error: "Indiquez la date de fin de la promotion." };
+  if (debut && fin <= debut)
+    return { error: "La fin de la promotion doit être après son début." };
+  return { promoPrix, promoDebut: debut, promoFin: fin };
+}
