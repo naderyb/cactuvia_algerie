@@ -5,11 +5,15 @@ import { db } from "@/db";
 import { gammes, products } from "@/db/schema";
 import OfferForm from "@/components/admin/OfferForm";
 import { requireUser } from "@/lib/session";
+import { dateTime, price } from "@/lib/format";
+import { activeCampaigns } from "@/lib/campaigns";
+import { effectivePrice } from "@/lib/promo";
 
 export const metadata: Metadata = { title: "Produits" };
 
 export default async function ProductsPage() {
   await requireUser();
+  const campaigns = await activeCampaigns();
   const rows = await db
     .select({ p: products, gamme: gammes.titre })
     .from(products)
@@ -47,6 +51,12 @@ export default async function ProductsPage() {
                   >
                     {p.nom}
                   </Link>
+                  {effectivePrice(p, campaigns).fin && (
+                    <span className="mt-1 block text-xs text-violet/70">
+                      Promo : {price(effectivePrice(p, campaigns).prix)} jusqu’au{" "}
+                      {dateTime(effectivePrice(p, campaigns).fin!)}
+                    </span>
+                  )}
                 </td>
                 <td>{gamme}</td>
                 <td className="py-2">
