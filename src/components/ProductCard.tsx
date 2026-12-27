@@ -3,6 +3,7 @@ import Link from "next/link";
 import { price } from "@/lib/format";
 import { img, toLine, type Product } from "@/lib/products";
 import AddToCart from "./AddToCart";
+import Price, { promoPercent } from "./Price";
 
 export default function ProductCard({ p, i = 0, priority = false }: { p: Product; i?: number; priority?: boolean }) {
   return (
@@ -34,9 +35,10 @@ export default function ProductCard({ p, i = 0, priority = false }: { p: Product
               Épuisé
             </span>
           )}
-          {p.badges.origine && (
-            <span className="absolute right-3 bottom-3 bg-creme/90 px-3 py-1.5 font-sans text-[0.62rem] tracking-[0.24em] text-violet uppercase">
-              {p.badges.origine} d’origine naturelle
+          {p.ancienPrix && (
+            <span className="absolute top-3 right-3 flex items-center gap-2 bg-violet px-3 py-1.5 font-sans text-[0.62rem] tracking-[0.24em] text-creme uppercase">
+              <span aria-hidden className="size-1.5 rotate-45 bg-orange" />-
+              {promoPercent(p)} %
             </span>
           )}
         </div>
@@ -50,7 +52,7 @@ export default function ProductCard({ p, i = 0, priority = false }: { p: Product
         </h3>
         <div className="mt-1 flex items-baseline justify-between text-sm">
           <span className="text-violet/70">{p.specs.Contenance}</span>
-          <span className="font-sans text-base">{price(p.prix)}</span>
+          <Price p={p} className="font-sans text-base" />{" "}
         </div>
         <AddToCart
           line={toLine(p)}
