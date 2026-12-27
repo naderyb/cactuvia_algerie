@@ -571,3 +571,10 @@ html:not(.js) .hero-arch .kb {
     padding-bottom: 0 !important;
   }
 }
+
+body[data-banner] .site-header {
+  top: 2.25rem;
+}
+body[data-banner] main {
+  padding-top: 2.25rem;
+}
