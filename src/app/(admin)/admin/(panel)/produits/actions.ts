@@ -4,7 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { db } from "@/db";
 import { products, type Images } from "@/db/schema";
-import { productSchema } from "@/lib/product-form";
+import { parsePromo, productSchema } from "@/lib/product-form";
 import { requireUser } from "@/lib/session";
 import { saveImage } from "@/lib/uploads";
 
@@ -35,6 +35,9 @@ export async function saveProduct(
     : [];
   if (id && !current) return { error: "Ce produit n’existe plus." };
 
+  const promo = parsePromo(form, data.prix);
+  if ("error" in promo) return { error: promo.error };
+
   const slug = current?.slug ?? slugify(data.nom);
   if (!slug)
     return { error: "Nom : utilisez au moins une lettre ou un chiffre." };
@@ -54,6 +57,7 @@ export async function saveProduct(
     }
     const values = {
       ...data,
+      ...promo,
       slug,
       publie,
       enSelection: form.get("enSelection") === "on",
