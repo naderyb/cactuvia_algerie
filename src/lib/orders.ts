@@ -93,7 +93,6 @@ const placed = async (reference: string): Promise<OrderResult> => ({
   receipt: await receiptOf(reference),
 });
 
-/** Le navigateur n’est jamais cru : prix, frais et stock viennent de la base. */
 export async function createOrder(input: unknown): Promise<OrderResult> {
   const parsed = orderSchema.safeParse(input);
   if (!parsed.success)
